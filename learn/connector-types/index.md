@@ -2,7 +2,7 @@
 layout: default
 title: "高周波(RF)同軸コネクタの種類と周波数一覧（SMA・N型・BNC・3.5mm・2.92mm）"
 description: "SMA、QMA、N型、BNC、TNC、7/16、3.5mm、2.92mm（K）、2.4mm、1.85mm（Vコネクタ）、F型の結合、使用周波数の目安、用途、嵌合トルクを一覧にします。値は学習用の目安で、製品の保証値ではありません。"
-lastmod: 2026-11-29
+lastmod: 2026-11-30
 permalink: /learn/connector-types/
 ---
 
@@ -29,6 +29,7 @@ permalink: /learn/connector-types/
 | TNC | ねじ | 標準は DC–11 GHz。精密は DC–18 GHz | 振動のある無線、アンテナ、屋外 | 0.46–0.69 N·m。別資料では 0.51–0.67 N·m |
 | 7/16（7-16） | ねじ | DC–7.5 GHz | 屋外の中〜大電力、移動通信 | 25–30 N·m |
 | 4.3-10 | ねじ、手締め、クイックロック | 規格は 6 GHz まで。シリーズ資料は DC–12 GHz | 移動通信。例は RRU とアンテナ | ねじは 5 N·m。手締めはトルクなし |
+| 4.1-9.5 | 規格とシリーズ資料はねじ。別の概要はプッシュプルと書く | 規格は 14 GHz まで。別のカタログは 6 GHz | 屋外の移動通信 | シリーズ資料は 10 Nm。別の表は 10–12 N·m |
 | 2.92 mm（K） | ねじ | DC–40 GHz。一部は 43.5 GHz | 精密な計測 | 各メーカーの仕様 |
 | 3.5 mm | ねじ | DC–26.5 GHz | 精密な計測 | 各メーカーの仕様 |
 | 2.4 mm | ねじ | DC–50 GHz | 精密な計測 | 各メーカーの仕様 |
@@ -87,7 +88,11 @@ BNC の接触部を、ねじ結合にしたものです。Amphenol RF は、標�
 
 ## 4.3-10
 
-IEC の呼びは series 4,3-10 です。Rosenberger は 4.3-10 と書きます。外導体内径の題は 10 mm、結合はねじ、手締め、クイックロックです。IEC 61169-54 の上限は 6 GHz、Rosenberger の周波数範囲は DC–12 GHz です。6 と 12 を、一つの上限にはしません。ねじの推奨として確認できたのは 5 N·m です。上の 7/16 の 25–30 N·m を、このねじへは写しません。手締めは、トルクなし、と製品案内が書きます。外径、ピッチ、PIM、N 型、互いに嵌合しないことは [7/16と4.3-10]({{ '/learn/7-16-43-10/' | relative_url }}) です。N 型との嵌合、周波数、電力、PIM、トルク、結合の三種類は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) です。NEX10 は別の界面です。呼びの 10 を、この 10 mm と同じ寸法としては読みません。読み分けは [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }}) です。7/16 と NEX10 のあいだは [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。N 型と NEX10 のあいだは [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。
+IEC の呼びは series 4,3-10 です。Rosenberger は 4.3-10 と書きます。外導体内径の題は 10 mm、結合はねじ、手締め、クイックロックです。IEC 61169-54 の上限は 6 GHz、Rosenberger の周波数範囲は DC–12 GHz です。6 と 12 を、一つの上限にはしません。ねじの推奨として確認できたのは 5 N·m です。上の 7/16 の 25–30 N·m を、このねじへは写しません。手締めは、トルクなし、と製品案内が書きます。外径、ピッチ、PIM、N 型、互いに嵌合しないことは [7/16と4.3-10]({{ '/learn/7-16-43-10/' | relative_url }}) です。N 型との嵌合、周波数、電力、PIM、トルク、結合の三種類は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) です。NEX10 は別の界面です。呼びの 10 を、この 10 mm と同じ寸法としては読みません。読み分けは [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }}) です。7/16 と NEX10 のあいだは [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。N 型と NEX10 のあいだは [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。同じ現場で並ぶ 4.1-9.5 とは、外導体内径の題が 9,5 mm と 10 mm で、直接の嵌合相手ではありません。ねじの呼びがどちらも M20×1 でも、近い寸法を嵌合には読みません。読み分けは [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。
+
+## 4.1-9.5
+
+ねじ結合の 50 Ω です。IEC の呼びは type 4,1-9,5 です。題の外導体内径は 9,5 mm です。IEC 61169-11 の上限は 14 GHz、Rosenberger の周波数範囲も DC to 14 GHz、推奨トルクは 10 Nm です。別のカタログは 6 GHz まで、別の概要はプッシュプルと書きます。14 と 6 と、約 7.25 を、一つの上限にはしません。10 Nm を、4.3-10 のねじの 5 N·m へは写しません。ねじの呼びが M20×1 でも、4.3-10 とは直接の嵌合相手ではありません。外導体内径、周波数、電力、PIM、トルク、アダプタは [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。
 
 ## 2.92 mm（K）
 
@@ -141,6 +146,9 @@ SMA、3.5 mm、2.92 mm は、機械的には互いに差さることがありま
 - IEC 61169-54:2021（4,3-10。Webstore。外導体内径 10 mm、上限 6 GHz、ねじ／手締め／クイックロック）: https://webstore.iec.ch/en/publication/63365
 - Rosenberger、4.3-10 製品案内（DC–12 GHz、ねじの推奨 5 N·m、手締めはトルクなし）: https://www.rosenberger.com/product/43-10/
 - Rosenberger、4.3-10 シリーズ技術資料（DC–12 GHz、推奨トルク 5 N·m、試験 8 N·m）: https://www.rosenberger.com/fileadmin/content/headquarter/Products_Services/COM/4.3-10/64-000-000_TD_01.pdf
+- IEC 61169-11:2017（4,1-9,5。Webstore。外導体内径 9,5 mm、ねじ、14 GHz まで）: https://webstore.iec.ch/en/publication/28591
+- Rosenberger、4.1-9.5 製品案内（IEC 60169-11、DIN 47231、DC to 14 GHz、screw-on）: https://www.rosenberger.com/product/41-95/
+- Rosenberger、4.1-9.5 シリーズ技術資料（DC to 14 GHz、推奨トルク 10 Nm、試験 15 Nm 以下）: https://www.rosenberger.com/fileadmin/content/headquarter/Products_Services/COM/4.1-9.5/65-000-000_TD_01.pdf
 - Rosenberger、RPC-2.92（DC–40 GHz、一部 43.5 GHz、SMA・3.5 mm と嵌合）: https://www.rosenberger.com/product/rpc-292/
 - Amphenol RF、2.92 mm（DC–40 GHz、K という呼び、ねじ）: https://www.amphenolrf.com/en-us/products/rf-connectors/2-92-mm-connectors/
 - Anritsu、Extended-K（K を 2.92 mm とし、43.5 GHz、SMA・3.5 mm との嵌合）: https://dl.cdn-anritsu.com/en-us/test-measurement/files/Brochures-Datasheets-Catalogs/datasheet/11410-01192B.pdf
