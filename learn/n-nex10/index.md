@@ -2,7 +2,7 @@
 layout: default
 title: "N型とNEX10の違いと使い分け"
 description: "N型（type N）とNEX10の違いを、外導体内径7 mmと5,0 mm、5/8-24とM10×0.75、直接は嵌合しないこと、出典ごとの周波数と電力とPIMとトルクと結合の種類、保護された接点、屋外、変換アダプタで整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-11-30
+lastmod: 2026-12-02
 permalink: /learn/n-nex10/
 ---
 
@@ -18,7 +18,7 @@ IEC 61169-16:2006 の題は、外導体内径 7 mm（0,276 in）、ねじ結合�
 
 ここにある数字は、公開の規格の題と要旨、公開プレビューの適用範囲と寸法の行、メーカーの製品案内と技術資料とフライヤーとアプリケーションノート、変換アダプタの公開データシートから取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、規格の文と、製品案内の周波数と、リターンロスの行の終わりは、別の数字です。平均して一つの上限にはしません。無い行は、空のままにします。
 
-7/16 との嵌合、電力、PIM、トルクは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。4.3-10 とのねじ、周波数、電力、PIM、トルク、結合の三種類は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) です。4.3-10 と NEX10 のあいだは [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }}) です。7/16 と NEX10 のあいだは [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。同じ現場で並ぶ 4.1-9.5 と 4.3-10 も、直接の嵌合相手ではありません。読み分けは [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。N 型の 50 Ω と 75 Ω の見分けと、誤嵌合の注意は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。このページは、N 型に両方があることと、NEX10 の開いた資料が 50 Ω であることと、その導線にとどめます。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。N 型も NEX10 も、コネクタの呼びです。5G や LTE という帯域の言葉ではありません。
+7/16 との嵌合、電力、PIM、トルクは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。4.3-10 とのねじ、周波数、電力、PIM、トルク、結合の三種類は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) です。4.3-10 と NEX10 のあいだは [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }}) です。7/16 と NEX10 のあいだは [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。同じ現場で並ぶ 4.1-9.5 と 4.3-10 も、直接の嵌合相手ではありません。読み分けは [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。7/16 と 4.1-9.5 のあいだは [7/16と4.1-9.5]({{ '/learn/7-16-41-95/' | relative_url }}) です。N 型の 50 Ω と 75 Ω の見分けと、誤嵌合の注意は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。このページは、N 型に両方があることと、NEX10 の開いた資料が 50 Ω であることと、その導線にとどめます。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。N 型も NEX10 も、コネクタの呼びです。5G や LTE という帯域の言葉ではありません。
 
 Webstore の題、開いたプレビュー、Rosenberger の製品案内、HUBER+SUHNER の系列案内、2022年6月付けのアプリケーションノートは、NEX10 の横に ® を置きます。Radiall の系列ページは ™ を置きます。Amphenol RF の系列概要の見出しに、このページが読んだ ® と ™ はありません。IEC の注は、NEX10® を市販品の例として書き、IEC がその製品を推奨する趣旨ではない、と書きます。経緯、発明者、商標の正式名は、このページでは決めません。
 
@@ -255,7 +255,7 @@ TE Connectivity の公開ページで、このページが開いたのは N 型�
 
 ## 関連するページ
 
-- 結合と用途の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、N 型と 7/16 は [N型と7/16]({{ '/learn/n-7-16/' | relative_url }})、N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、4.1-9.5 と 4.3-10 は [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }})、4.3-10 と NEX10 は [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }})、7/16 と NEX10 は [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。
+- 結合と用途の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、N 型と 7/16 は [N型と7/16]({{ '/learn/n-7-16/' | relative_url }})、N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、4.1-9.5 と 4.3-10 は [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }})、7/16 と 4.1-9.5 は [7/16と4.1-9.5]({{ '/learn/7-16-41-95/' | relative_url }})、4.3-10 と NEX10 は [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }})、7/16 と NEX10 は [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。
 - N 型と SMA は [N型とSMA]({{ '/learn/n-sma/' | relative_url }})、上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - PIM の現象としての説明は [深掘り]({{ '/learn/master/' | relative_url }})、オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }})、反射の読み方は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。
 - 帯域の呼びは [規格・周波数]({{ '/spectrum/' | relative_url }})、短い定義は [用語集の N 型]({{ '/glossary/' | relative_url }}#n-type) と [NEX10]({{ '/glossary/' | relative_url }}#nex10) です。名前の話は [第8話]({{ '/manga/08-paul-neill/' | relative_url }}) です。会話はフィクション演出です。経緯と発明者は、このページでは決めません。
