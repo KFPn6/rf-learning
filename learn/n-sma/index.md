@@ -2,7 +2,7 @@
 layout: default
 title: "N型とSMAの違いと見分け方"
 description: "N型とSMAの違いを、ねじの呼び、外導体内径、結合ナットの二面幅、周波数と電力の目安、屋外のシール、変換アダプタで整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-11-29
+lastmod: 2026-12-03
 permalink: /learn/n-sma/
 ---
 
@@ -166,7 +166,7 @@ N と SMA は、ねじが掛かり合う相手ではありません。RP-SMA の
 
 ## 関連するページ
 
-- 結合、用途、トルクの早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、ねじとバヨネットの使い分けは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) と [N型とBNC]({{ '/learn/n-bnc/' | relative_url }})、どちらもねじの SMA と TNC は [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }})、どちらもねじの N 型と TNC は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }})、どちらもねじの N 型と 7/16 は [N型と7/16]({{ '/learn/n-7-16/' | relative_url }})、N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、N 型と NEX10 は [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。
+- 結合、用途、トルクの早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、ねじとバヨネットの使い分けは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) と [N型とBNC]({{ '/learn/n-bnc/' | relative_url }})、どちらもねじの SMA と TNC は [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }})、どちらもねじの N 型と TNC は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }})、どちらもねじの N 型と 7/16 は [N型と7/16]({{ '/learn/n-7-16/' | relative_url }})、N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、N 型と 4.1-9.5 は [N型と4.1-9.5]({{ '/learn/n-41-95/' | relative_url }})、N 型と NEX10 は [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。
 - SMA と 3.5 mm、2.92 mm のピン径と誘電体は [互換のページ]({{ '/learn/sma-35-292-compat/' | relative_url }})、中心を入れ替えた呼びは [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }})、クイックロックの QMA は [QMAとSMA]({{ '/learn/qma-sma/' | relative_url }}) です。
 - 締付の幅は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) と [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - 同じ type N の 50 Ω と 75 Ω は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。75 Ω の別の例は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) と [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。

@@ -2,7 +2,7 @@
 layout: default
 title: "7/16 DINと4.1-9.5の違いと使い分け"
 description: "7/16（IEC の type 7-16）と 4.1-9.5（type 4,1-9,5）の違いを、外導体内径 16 mm と 9,5 mm、M29×1.5 と M20×1、直接は嵌合しないこと、出典ごとの周波数と電力と PIM とトルク、変換アダプタで整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-02
+lastmod: 2026-12-03
 permalink: /learn/7-16-41-95/
 ---
 
@@ -200,7 +200,7 @@ TE の 2081555-1 は、7/16 のプラグと 4.1/9.5 のプラグ、まっすぐ�
 
 4.3-10 は、第三の界面です。外導体内径の題は 10 mm です。ねじの呼びが、開いた資料では 4.1-9.5 と同じ M20×1 でも、直接の嵌合相手ではありません。7-16 の M29×1.5 とも、掛かり合いません。結合の三種類、周波数、電力、PIM、トルクは [7/16と4.3-10]({{ '/learn/7-16-43-10/' | relative_url }}) と [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。
 
-N 型の題の外導体内径は 7 mm です。7-16 の中心側の 7.00 と同じ寸法だ、とは読みません。ねじは 5/8-24 と M29×1.5 で、直接は嵌合しません。読み分けは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。N 型と 4.3-10 のあいだは [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) です。
+N 型の題の外導体内径は 7 mm です。7-16 の中心側の 7.00 と同じ寸法だ、とは読みません。ねじは 5/8-24 と M29×1.5 で、直接は嵌合しません。読み分けは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。N 型と 4.3-10 のあいだは [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) です。N 型と 4.1-9.5 のあいだは [N型と4.1-9.5]({{ '/learn/n-41-95/' | relative_url }}) です。
 
 NEX10 の題が外導体内径として置くのは、5 mm の側です。7-16 の 16 mm とも、4.1-9.5 の 9,5 mm とも、別です。読み分けは [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。
 
@@ -226,7 +226,7 @@ NEX10 の題が外導体内径として置くのは、5 mm の側です。7-16 �
 ## 関連するページ
 
 - 結合と用途の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、7/16 と 4.3-10 は [7/16と4.3-10]({{ '/learn/7-16-43-10/' | relative_url }})、4.1-9.5 と 4.3-10 は [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }})、N 型と 7/16 は [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。
-- N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、4.3-10 と NEX10 は [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }})、7/16 と NEX10 は [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }})、N 型と NEX10 は [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。
+- N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、N 型と 4.1-9.5 は [N型と4.1-9.5]({{ '/learn/n-41-95/' | relative_url }})、4.3-10 と NEX10 は [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }})、7/16 と NEX10 は [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }})、N 型と NEX10 は [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。
 - 7/16-28 は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。type 7-16 ではありません。
 - 上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - PIM の現象としての説明は [深掘り]({{ '/learn/master/' | relative_url }})、オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }})、反射の読み方は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。

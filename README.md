@@ -44,6 +44,7 @@
 - [4.1-9.5と4.3-10の違いと使い分け](https://kfpn6.github.io/rf-learning/learn/41-95-43-10/)
 - [7/16 DINと4.1-9.5の違いと使い分け](https://kfpn6.github.io/rf-learning/learn/7-16-41-95/)
 - [N型と4.3-10の違いと使い分け](https://kfpn6.github.io/rf-learning/learn/n-43-10/)
+- [N型と4.1-9.5の違いと使い分け](https://kfpn6.github.io/rf-learning/learn/n-41-95/)
 - [4.3-10とNEX10の違いと使い分け](https://kfpn6.github.io/rf-learning/learn/43-10-nex10/)
 - [7/16 DINとNEX10の違いと使い分け](https://kfpn6.github.io/rf-learning/learn/7-16-nex10/)
 - [N型とNEX10の違いと使い分け](https://kfpn6.github.io/rf-learning/learn/n-nex10/)
