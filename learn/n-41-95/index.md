@@ -2,7 +2,7 @@
 layout: default
 title: "N型と4.1-9.5の違いと使い分け"
 description: "N型（type N）と4.1-9.5（type 4,1-9,5）の違いを、外導体内径7 mmと9,5 mm、5/8-24とM20×1、直接は嵌合しないこと、出典ごとの周波数と電力とPIMとトルク、結合の種類、屋外、変換アダプタで整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-03
+lastmod: 2026-12-04
 permalink: /learn/n-41-95/
 ---
 
@@ -16,7 +16,7 @@ IEC 61169-16:2006 の題は、外導体内径 7 mm（0,276 in）、ねじ結合�
 
 ここにある数字は、公開の規格の題と要旨、公開プレビューの適用範囲と寸法の行、メーカーの製品案内と技術資料、計測器メーカーのアプリケーションノート、変換アダプタの公開ページと公開データシートから取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、規格の上限と、シリーズ資料の周波数範囲と、リターンロスの行の終わりと、アダプタ自身の行は、別の数字です。平均して一つの上限にはしません。無い行は、空のままにします。
 
-4.3-10 とのあいだは [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) と [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。7/16 とのあいだは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) と [7/16と4.1-9.5]({{ '/learn/7-16-41-95/' | relative_url }}) です。NEX10 とのあいだは [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。N 型の 50 Ω と 75 Ω の見分けと、誤嵌合の注意は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。このページは、N 型に両方があることと、その導線にとどめます。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。同じねじ同士の SMA との呼びの違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。N 型も 4.1-9.5 も、コネクタの呼びです。LTE や 5G という帯域の言葉ではありません。
+4.3-10 とのあいだは [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) と [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。7/16 とのあいだは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) と [7/16と4.1-9.5]({{ '/learn/7-16-41-95/' | relative_url }}) です。NEX10 とのあいだは [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。4.1-9.5 と NEX10 のあいだは [4.1-9.5とNEX10]({{ '/learn/41-95-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。N 型の 50 Ω と 75 Ω の見分けと、誤嵌合の注意は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。このページは、N 型に両方があることと、その導線にとどめます。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。同じねじ同士の SMA との呼びの違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。N 型も 4.1-9.5 も、コネクタの呼びです。LTE や 5G という帯域の言葉ではありません。
 
 ## 先に、確認できた違い
 
@@ -227,7 +227,7 @@ Amphenol RF の 4.1-9.5 アダプタの案内は、シリーズ内とシリー�
 
 7/16 の題の外導体内径は 16 mm です。ねじは、開いた資料では M29×1.5 です。N 型の 5/8-24 とも、4.1-9.5 の M20×1 とも、掛かり合いません。読み分けは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) と [7/16と4.1-9.5]({{ '/learn/7-16-41-95/' | relative_url }}) です。
 
-NEX10 の題が外導体内径として置くのは、5 mm の側です。N 型の 7 mm とも、4.1-9.5 の 9,5 mm とも、別です。読み分けは [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。
+NEX10 の題が外導体内径として置くのは、5 mm の側です。N 型の 7 mm とも、4.1-9.5 の 9,5 mm とも、別です。読み分けは [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。4.1-9.5 と NEX10 が直接嵌合しないこと、呼びの数字、周波数、電力、PIM、トルク、アダプタは [4.1-9.5とNEX10]({{ '/learn/41-95-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。
 
 ## 選定するときに見ること
 
@@ -243,7 +243,7 @@ NEX10 の題が外導体内径として置くのは、5 mm の側です。N 型�
 
 - 結合、用途、トルクの早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。
 - 5/8-24 と 1/4-36 は [N型とSMA]({{ '/learn/n-sma/' | relative_url }})、5/8-24 とバヨネットは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }})、5/8-24 と 7/16-28 は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。7/16-28 は、type 7-16 でも、4.1-9.5 でもありません。
-- N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、4.1-9.5 と 4.3-10 は [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }})、N 型と 7/16 は [N型と7/16]({{ '/learn/n-7-16/' | relative_url }})、7/16 と 4.1-9.5 は [7/16と4.1-9.5]({{ '/learn/7-16-41-95/' | relative_url }})、N 型と NEX10 は [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。
+- N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、4.1-9.5 と 4.3-10 は [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }})、N 型と 7/16 は [N型と7/16]({{ '/learn/n-7-16/' | relative_url }})、7/16 と 4.1-9.5 は [7/16と4.1-9.5]({{ '/learn/7-16-41-95/' | relative_url }})、N 型と NEX10 は [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }})、4.1-9.5 と NEX10 は [4.1-9.5とNEX10]({{ '/learn/41-95-nex10/' | relative_url }}) です。
 - N 型の 50 Ω と 75 Ω の見分けは [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }})、式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
 - 締付の幅は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) と [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - PIM の現象としての説明は [深掘り]({{ '/learn/master/' | relative_url }}) です。短い定義は [用語集の N 型]({{ '/glossary/' | relative_url }}#n-type) と [4.1-9.5]({{ '/glossary/' | relative_url }}#type-4-1-9-5) です。名前の話は [第8話]({{ '/manga/08-paul-neill/' | relative_url }}) です。会話はフィクション演出です。

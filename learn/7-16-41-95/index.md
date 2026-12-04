@@ -2,7 +2,7 @@
 layout: default
 title: "7/16 DINと4.1-9.5の違いと使い分け"
 description: "7/16（IEC の type 7-16）と 4.1-9.5（type 4,1-9,5）の違いを、外導体内径 16 mm と 9,5 mm、M29×1.5 と M20×1、直接は嵌合しないこと、出典ごとの周波数と電力と PIM とトルク、変換アダプタで整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-03
+lastmod: 2026-12-04
 permalink: /learn/7-16-41-95/
 ---
 
@@ -16,7 +16,7 @@ IEC 61169-4:2008 の題は、外導体内径 16 mm（0,63 in）、ねじロッ�
 
 ここにある数字は、公開の規格の題と要旨、公開プレビューの適用範囲と、ピン側の寸法の行、メーカーの製品案内と技術資料から取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、規格の上限と、シリーズ資料の周波数範囲と、リターンロスの行の終わりは、別の数字です。平均して一つの上限にはしません。無い行は、空のままにします。
 
-4.3-10 とのあいだは [7/16と4.3-10]({{ '/learn/7-16-43-10/' | relative_url }}) と [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。N 型とのあいだは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。NEX10 とのあいだは [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。7/16 も 4.1-9.5 も、コネクタの呼びです。LTE や 5G という帯域の言葉ではありません。
+4.3-10 とのあいだは [7/16と4.3-10]({{ '/learn/7-16-43-10/' | relative_url }}) と [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }}) です。N 型とのあいだは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。NEX10 とのあいだは [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }}) です。4.1-9.5 と NEX10 のあいだは [4.1-9.5とNEX10]({{ '/learn/41-95-nex10/' | relative_url }}) です。このページは、そちらの表を転記しません。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。7/16 も 4.1-9.5 も、コネクタの呼びです。LTE や 5G という帯域の言葉ではありません。
 
 ## 先に、確認できた違い
 
@@ -226,7 +226,7 @@ NEX10 の題が外導体内径として置くのは、5 mm の側です。7-16 �
 ## 関連するページ
 
 - 結合と用途の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、7/16 と 4.3-10 は [7/16と4.3-10]({{ '/learn/7-16-43-10/' | relative_url }})、4.1-9.5 と 4.3-10 は [4.1-9.5と4.3-10]({{ '/learn/41-95-43-10/' | relative_url }})、N 型と 7/16 は [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。
-- N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、N 型と 4.1-9.5 は [N型と4.1-9.5]({{ '/learn/n-41-95/' | relative_url }})、4.3-10 と NEX10 は [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }})、7/16 と NEX10 は [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }})、N 型と NEX10 は [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。
+- N 型と 4.3-10 は [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }})、N 型と 4.1-9.5 は [N型と4.1-9.5]({{ '/learn/n-41-95/' | relative_url }})、4.3-10 と NEX10 は [4.3-10とNEX10]({{ '/learn/43-10-nex10/' | relative_url }})、7/16 と NEX10 は [7/16とNEX10]({{ '/learn/7-16-nex10/' | relative_url }})、N 型と NEX10 は [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }})、4.1-9.5 と NEX10 は [4.1-9.5とNEX10]({{ '/learn/41-95-nex10/' | relative_url }}) です。
 - 7/16-28 は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。type 7-16 ではありません。
 - 上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、締付の幅は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - PIM の現象としての説明は [深掘り]({{ '/learn/master/' | relative_url }})、オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }})、反射の読み方は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。
