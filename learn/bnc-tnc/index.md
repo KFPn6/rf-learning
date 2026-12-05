@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "BNCとTNCの違いと使い分け"
-description: "BNCのバヨネットとTNCのねじ込みの違いを、外導体内径6.5mm、7/16-28、使用周波数の目安、振動試験の条件、混ぜたときの注意、50Ωと75Ωで整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-11-23
+description: "BNCのバヨネットとTNCのねじ込みの違いを、外導体内径6.5mm、7/16-28、使用周波数の目安、振動試験の条件、混ぜたときの注意で整理します。TNCの50Ωと75Ωの見分けは別ページです。値は学習用で、製品の保証値ではありません。"
+lastmod: 2026-12-05
 permalink: /learn/bnc-tnc/
 ---
 
@@ -14,7 +14,7 @@ BNC と TNC は、外導体の内径の呼びがどちらも 6.5 mm の同軸コ
 
 ここにある数字は、公開の規格のプレビューと、メーカーの製品案内から取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、資料が複数の周波数と、複数の振動試験の条件を置きます。平均して一つの上限にはしません。
 
-50 Ω と 75 Ω のピン径、誘電体の見え方、境目の 0.2 は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。4、10、11、12、18 を一つの上限にしない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。スナップオンの MCX や、基板へ押し込む U.FL は、この 6.5 mm の組ではありません。[小型RFコネクタ]({{ '/learn/small-rf-connectors/' | relative_url }}) です。名前の展開は [第10話]({{ '/manga/10-bnc-name/' | relative_url }}) です。会話はフィクション演出で、発明者とは断定しません。5/8-24 の N 型と、このバヨネットの使い分けは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }}) です。同じねじ同士の N 型と TNC は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。
+50 Ω と 75 Ω のピン径、誘電体の見え方、境目の 0.2 は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。TNC の 50 Ω と 75 Ω は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、その表を写しません。オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。4、10、11、12、18 を一つの上限にしない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。スナップオンの MCX や、基板へ押し込む U.FL は、この 6.5 mm の組ではありません。[小型RFコネクタ]({{ '/learn/small-rf-connectors/' | relative_url }}) です。名前の展開は [第10話]({{ '/manga/10-bnc-name/' | relative_url }}) です。会話はフィクション演出で、発明者とは断定しません。5/8-24 の N 型と、このバヨネットの使い分けは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }}) です。同じねじ同士の N 型と TNC は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。
 
 ## 先に、確認できた違い
 
@@ -27,7 +27,7 @@ BNC と TNC は、外導体の内径の呼びがどちらも 6.5 mm の同軸コ
 | ピンの径の行 | IEC 61169-8 と IEC 61169-63 の d は、どちらも 1.32–1.37 mm | IEC 61169-17 のピン中心の d は 1.32–1.37 mm。IEC 61169-26 の一般側の表の d も 1.32–1.37 mm。grade 0 の表の d は 1.34–1.37 mm |
 | その資料の周波数 | Rosenberger の 50 Ω は最大 DC–10 GHz、最適 DC–4 GHz。75 Ω は最大 DC–4 GHz、最適 DC–1 GHz。Amphenol のカタログは、低い反射を 4 GHz まで、動作を 11 GHz まで。現行の製品ページは、標準を DC–4 GHz、拡張を DC–12 GHz | IEC 61169-17 は 11 GHz まで。Amphenol は DC–11 GHz、拡張は DC–18 GHz。Rosenberger の市販 TNC の 50 Ω は最大 DC–10 GHz、最適 DC–4 GHz。75 Ω は最大 DC–4 GHz、最適 DC–1.5 GHz。RPC-TNC と IEC 61169-26 は 18 GHz まで |
 | 振動試験の行 | Amphenol の現行ページと、PDF のカタログは、MIL-STD-202 Method 204 の Condition D | Amphenol の現行ページは、同じ Method 204 の Condition B。Rosenberger の RPC-TNC は Condition D |
-| 50 Ω と 75 Ω | 機械的に嵌合しうる、と複数の資料が書く。反射は残る | Connex は、50 Ω と 75 Ω が相互に嵌合する、と書く。Rosenberger は、標準化された界面では完全な 75 Ω は実現できない、と書く |
+| 50 Ω と 75 Ω | 機械的に嵌合しうる、と複数の資料が書く。反射は残る。詳細は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) | 50 Ω と 75 Ω を置く資料がある。周波数と嵌合の行は出典で分かれる。詳細は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }})。この表は写さない |
 
 </div>
 
@@ -77,11 +77,11 @@ ANSI が公開する IEC 60169-17 第1版のプレビューは、この型を市
 
 BNC 側で、このページが並べる行は次です。Rosenberger は、50 Ω の最適を DC–4 GHz、最大を 10 GHz、75 Ω の最適を DC–1 GHz、最大を 4 GHz とします。Amphenol の PDF カタログは、動作を 11 GHz まで、低い反射を 4 GHz まで、と書きます。同じ社の現行の製品ページは、50 Ω も 75 Ω も、標準を DC–4 GHz、拡張設計を DC–12 GHz とします。50 Ω の VSWR の行は、DC–4 GHz で最大 1.3 です。75 Ω の同じ範囲は最大 1.5 で、12G の製品は 6 GHz までと 12 GHz までで別の行です。FAQ は、標準をおよそ 4 GHz、放送向けの精密な 75 Ω を 12 GHz まで、と書きます。仕様表の「50 Ω も拡張は 12 GHz」と、FAQ の「12 GHz は精密な 75 Ω」は、別の文です。4、10、11、12 を平均しません。ピン径と誘電体の読み分けは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。
 
-TNC 側の行は次です。IEC 61169-17:2022 の適用範囲は、11 GHz までです。Amphenol の現行ページは、DC–11 GHz、拡張設計は DC–18 GHz です。特徴の文は、11 GHz まで、ケーブルに依存する、とも書きます。仕様表の VSWR は、DC–11 GHz で最大 1.3 です。この電気の表のインピーダンスは 50 Ω です。同じページは、50 Ω と 75 Ω がある、と特徴に書きます。75 Ω の周波数を、この 1.3 の行へは写しません。Rosenberger の市販 TNC は、50 Ω が最大 DC–10 GHz、最適 DC–4 GHz、75 Ω が最大 DC–4 GHz、最適 DC–1.5 GHz です。10 と 11、4 と 1.5 を、一つの TNC の上限にはしません。
+TNC 側で、このページが系列の比較に置く行は次です。IEC 61169-17:2022 の適用範囲は、11 GHz までです。Amphenol の現行ページは、DC–11 GHz、拡張設計は DC–18 GHz です。仕様表のインピーダンスは 50 Ω です。同じページは、50 Ω と 75 Ω がある、と特徴に書きます。75 Ω の周波数を、この表の行へは写しません。市販系列で資料が 10 GHz、4 GHz、1.5 GHz、1 GHz を置く読み分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、その表を写しません。11 と 18 を、一つの TNC の上限にはしません。
 
-18 GHz は、さらに別の行です。IEC 61169-26:2013 の適用範囲は、TNCA、50 Ω、ねじ結合、動作周波数の限度は 18 GHz まで、です。11 GHz を超える用途に勧める、とも書きます。Rosenberger の RPC-TNC は、界面を IEC 61169-26、周波数を DC–18 GHz、リターンロスを DC–18 GHz で 23 dB より大きい、とします。Amphenol の拡張設計の 18 GHz を、IEC 61169-17 の 11 GHz の更新には読みません。RPC-TNC の 18 GHz を、市販 TNC の最適 4 GHz の更新にも読みません。
+18 GHz は、さらに別の行です。IEC 61169-26:2013 の適用範囲は、TNCA、50 Ω、ねじ結合、動作周波数の限度は 18 GHz まで、です。11 GHz を超える用途に勧める、とも書きます。Rosenberger の RPC-TNC は、界面を IEC 61169-26、周波数を DC–18 GHz、リターンロスを DC–18 GHz で 23 dB より大きい、とします。Amphenol の拡張設計の 18 GHz を、IEC 61169-17 の 11 GHz の更新には読みません。RPC-TNC の 18 GHz を、市販系列の 50 Ω と 75 Ω の行の更新にも読みません。その行は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。
 
-Connex は、50 Ω を 0–11 GHz、VSWR 最大 1.3、75 Ω を 0–1 GHz とします。75 Ω の VSWR は 1.05 + 0.1×f（f は GHz）で、DC から 1 GHz です。1 GHz では 1.15 です。同社が typical の SWR として書く 1.15:1 も、1 GHz の行です。この 1.15 は、標準化された嵌合面の中の 75 Ω のずれについて書かれた数字です。50 Ω と 75 Ω をつないだ境目の 1.50 ではありません。境目の計算は、あとの節です。
+50 Ω と 75 Ω をつないだ境目の計算と、カタログが 75 Ω の嵌合面に書く別の数字は、[TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、その式を写しません。
 
 ケーブルとアダプタと、嵌合した相手の低い側で、系列の欄の数字まで届かないことがあります。読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。同軸と光ファイバー、同軸と USB-C で、コネクタの系列ごとに上限が分かれる、という並びは [同軸と光ファイバー]({{ '/learn/compare/coax-vs-fiber/' | relative_url }}) と [同軸と USB-C]({{ '/learn/compare/coax-vs-usbc/' | relative_url }}) です。
 
@@ -109,7 +109,7 @@ BNC は、二本のラグが四分の一回転で掛かるバヨネットです�
 
 中心がピンか穴かだけでは、BNC と TNC は分かれません。資料上のプラグは、どちらの系列も、結合の側にピンを置く形があります。ピン径の行は、IEC 61169-8 も IEC 61169-17 も 1.32–1.37 mm です。目視の太さを、その公差の測定にはしません。
 
-50 Ω か 75 Ω かも、このピン径の行だけでは決まりません。BNC でそれをどう読むかは [別のページ]({{ '/learn/bnc-50-75/' | relative_url }}) です。TNC の 75 Ω は、次の節です。部品番号、刻印、データシートで分けます。
+50 Ω か 75 Ω かも、このピン径の行だけでは決まりません。BNC でそれをどう読むかは [別のページ]({{ '/learn/bnc-50-75/' | relative_url }}) です。TNC の 50 Ω と 75 Ω は [別のページ]({{ '/learn/tnc-50-75/' | relative_url }}) です。部品番号、刻印、データシートで分けます。
 
 RP-TNC は、ねじが TNC のまま、中心の向きを入れ替える資料です。Amphenol の RP-TNC のページは、逆極性の界面は標準の TNC と嵌合しない、と書きます。逆極性のオスはメス型の接触子を持ち、その逆もそうである、とも書きます。標準の TNC と、ナットが回ることと、中心がつながることは別です。同じ 1/4-36 で中心を入れ替えた例は [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }}) です。ねじの呼びは、TNC の 7/16-28 とは違います。
 
@@ -123,15 +123,9 @@ RP-TNC は、ねじが TNC のまま、中心の向きを入れ替える資料�
 
 ### 50 Ω と 75 Ω
 
-Connex は、75 Ω の TNC と 50 Ω の TNC は、すべて相互に嵌合する、と書きます。Rosenberger の RPC-TNC の製品案内は、標準の TNC と相互嵌合し、50 Ω と 75 Ω の両方、と書きます。RPC-TNC 自身のインピーダンスの欄は 50 Ω です。嵌合できることを、電気的に同じ系統だ、とは読みません。
+TNC にも、50 Ω と 75 Ω を置く資料があります。IEC 61169-17 の題は 50 Ω です。この題だけを、75 Ω の TNC の定義には使いません。周波数、標準化された嵌合面の案内、機械的な嵌合と電気の違い、部品番号での見分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、その表を写しません。
 
-Rosenberger の市販 TNC は、国際的に標準化された TNC の界面寸法では、完全な 75 Ω は実現できない、と書きます。50 Ω の界面の案内も、75 Ω の界面の案内も、IEC 60169-17、MIL-PRF-39012、DIN EN 122200 です。75 Ω 専用の別番号を、その案内は挙げていません。Connex も、標準化された嵌合面寸法の中では完全な 75 Ω は実現できない、と書きます。1000 MHz までは、その小さなずれは実用上無視できる、とも書きます。1 GHz の typical の SWR は 1.15:1 です。上の式の 1.15 と同じ側です。BNC で Connex が書いた「完全な 75 Ω は実現できない」と、この TNC の文を、一つの設計には読みません。系列が違います。
-
-同じ Connex の部品表には、アスタリスクを付けた行があります。注は、中心コンタクトが 0.053 インチ、金めっき 30 µin で、true 75 Ω、と書きます。0.053 × 25.4 = 1.3462 mm です。この計算は、プラグの D の 1.32–1.37 mm の内側です。注の true 75 Ω を、標準の嵌合面では完全な 75 Ω は実現できない、という前の文の取り消しには読みません。二つの文は、同じカタログの別の場所です。0.053 インチを、75 Ω だからピンが細い、という見分けにも使いません。
-
-実数の一つの境目で 50 Ω と 75 Ω をつなぐとき、入射側から見た電圧の反射係数の絶対値は 0.2、VSWR は 1.50、リターンロスは 13.98 dB です。計算の置き場所は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) と [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。欄へ入れるなら [電卓]({{ '/learn/calculator/#reflect' | relative_url }}) です。この 1.50 は、理想化した一つの境目の計算です。Connex の 1.15 でも、Amphenol の 1.3 でもありません。TNC のカタログがコネクタ自身に書く VSWR には読みません。
-
-BNC の規格が、50 Ω と 75 Ω を非破壊で嵌合できる側へ置く文を、TNC へは写しません。N 型の 75 Ω が、50 Ω との誤嵌合で壊れうる、という IEC 61169-16 の警告も、TNC の文ではありません。N 型の注意は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。
+BNC のピン径と誘電体の見え方は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。N 型の嵌合の読みは [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。どちらの文も、TNC の文としては写しません。
 
 ### TNC と TNCA
 
@@ -150,7 +144,7 @@ Connex のカタログは、逆極性は部品番号に RP、逆ねじは RT を
 ## 選定するときに見ること
 
 - 図面で、BNC か TNC か TNCA か、50 Ω か 75 Ω か、プラグかジャックか、標準か逆極性か、を見ます。小さいバヨネット、という一語では注文しません。
-- 周波数は、資料の行のまま置きます。BNC は、Rosenberger の 4 GHz と 10 GHz、カタログの 4 GHz と 11 GHz、現行ページの 4 GHz と 12 GHz です。TNC は、IEC 61169-17 の 11 GHz、Amphenol の 11 GHz と拡張の 18 GHz、Rosenberger の市販系列の 4 GHz と 10 GHz、75 Ω の 1.5 GHz と 4 GHz、Connex の 75 Ω の 1 GHz、TNCA と RPC-TNC の 18 GHz です。
+- 周波数は、資料の行のまま置きます。BNC は、Rosenberger の 4 GHz と 10 GHz、カタログの 4 GHz と 11 GHz、現行ページの 4 GHz と 12 GHz です。TNC の系列としては、IEC 61169-17 の 11 GHz、Amphenol の 11 GHz と拡張の 18 GHz、TNCA と RPC-TNC の 18 GHz です。50 Ω と 75 Ω で分かれる行は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。
 - 振動は、ねじという言葉と、試験条件の文字を、別々に見ます。Amphenol の現行ページでは、BNC が Method 204 の Condition D、TNC が Condition B です。RPC-TNC は Condition D です。1980年の Method 204D では、B が 15 g peak、D が 20 g peak です。この大小を、系列全体の耐振動の順位にはしません。
 - 締付は、端の系列の行です。TNC の 0.46–0.69 N·m と 0.51–0.67 N·m を、BNC の四分の一回転へは使いません。試験トルクの 1.70 N·m を、推奨の嵌合トルクには読みません。
 - 屋外は、カタログの weatherproof という語だけでは決めません。Amphenol の TNC は、IP67 のシールを選べる、と書きます。すべての TNC が IP67 だ、とは書いていません。ガスケットの有無は、その製品の図面です。
@@ -158,7 +152,7 @@ Connex のカタログは、逆極性は部品番号に RP、逆ねじは RT を
 
 ## 関連するページ
 
-- ピン径、誘電体、境目の 0.2 は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
+- ピン径、誘電体、境目の 0.2 は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、TNC の 50 Ω と 75 Ω は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }})、式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
 - 上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、結合の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。
 - 5/8-24 と 1/4-36 は [N型とSMA]({{ '/learn/n-sma/' | relative_url }})、ねじの N 型とバヨネットは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }})、どちらもねじの N 型と TNC は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }})、ねじとバヨネットの使い分けは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }})、どちらもねじの SMA と TNC は [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }})、中心を入れ替えた呼びは [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }})、75 Ω の別のねじは [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。
 - スナップオンと押し込みは [小型RFコネクタ]({{ '/learn/small-rf-connectors/' | relative_url }}) です。系列ごとに上限が分かれる並びは [同軸と光ファイバー]({{ '/learn/compare/coax-vs-fiber/' | relative_url }}) と [同軸と USB-C]({{ '/learn/compare/coax-vs-usbc/' | relative_url }}) です。
@@ -167,14 +161,14 @@ Connex のカタログは、逆極性は部品番号に RP、逆ねじは RT を
 
 ## 出典
 
-結合、径、周波数、振動、嵌合、75 Ω は、次の公開資料で確認しました。界面の図面と、規格の表そのものは転載していません。上の図は、このページで描いたものです。11.1125 は、7/16 インチに 25.4 を掛けた計算です。0.2、1.50、13.98 dB の置き場所は、関連するページに書いた式です。1.15 は、Connex の式へ 1 GHz を入れた値と、同社が typical と書く値の両方です。1.3462 は、0.053 インチに 25.4 を掛けた計算です。規格本文の有償版は、適用範囲と、ここへ転記した表の範囲で参照しています。Method 213 の Condition G と I の加速度は、このページでは読んでいません。
+結合、径、周波数、振動、嵌合は、次の公開資料で確認しました。界面の図面と、規格の表そのものは転載していません。上の図は、このページで描いたものです。11.1125 は、7/16 インチに 25.4 を掛けた計算です。TNC の 50 Ω と 75 Ω の行、境目の計算、1.15、0.053 インチの注は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、その表を写しません。規格本文の有償版は、適用範囲と、ここへ転記した表の範囲で参照しています。Method 213 の Condition G と I の加速度は、このページでは読んでいません。
 
 - IEC 61169-17:2022 の公開プレビュー（外導体内径 6.5 mm（0.256 in）、ねじ結合、50 Ω、type TNC。動作周波数は 11 GHz まで。ピン中心の d は 1.32–1.37 mm。注に、結合ナットを前に出した位置。ソケット側の注は、1.32 mm から 1.37 mm のゲージピンと嵌合したときの要求。開いたプレビューの表に 7/16-28 の文字は無い。図面は転載していない）: https://cdn.standards.iteh.ai/samples/104754/87ebf1f4d7be44529fd3dbc5c2f7a35d/IEC-61169-17-2022.pdf
 - IEC 61169-17:2022（Webstore。題は type TNC）: https://webstore.iec.ch/en/publication/67903
 - IEC 60169-17 第1版の公開プレビュー（ANSI。ねじ結合、外導体内径 6.5 mm、50 Ω、type TNC。市販名 TNC は、バヨネットの BNC、IEC 169-8 から導かれた、と書く）: https://webstore.ansi.org/preview-pages/IEC/preview_iec60169-17%7Bed1.0%7Db.img.pdf
 - IEC 61169-26:2013 の公開プレビュー（TNCA、50 Ω、ねじ結合、動作周波数の限度は 18 GHz まで。11 GHz を超える用途に勧める。ソケット中心の誘電体が基準面を超えないとき、IEC 60169-17 と IEC 60169-26 の TNC と適合する。適合させても性能は保証されない。重なる PTFE は使わない、と注。ピン中心の図は 7/16-28UNEF-2B、ソケット中心の図は 7/16-28UNEF-2A。適用範囲は一般を grade 2、標準試験を grade 0。寸法の見出し 3.1 は Grade 1 と読める。Table 1 の d は 1.32–1.37 mm。Grade 0 の Table 4 の d は 1.34–1.37 mm。図面は転載していない）: https://cdn.standards.iteh.ai/samples/18737/a619306920b04ab58dfc93a9b48e81cf/IEC-61169-26-2013.pdf
-- Rosenberger、TNC 50 Ω / 75 Ω（BNC の特性と界面寸法に基づく。ねじのロックにより、BNC より高い環境負荷で使える、と書く。注は、展開を Threaded Neill Concelman と Thread Navy Connector の二つ書く。このページはそのどちらも採らない。50 Ω は最大 10 GHz、最適 4 GHz。75 Ω は最大 4 GHz、最適 1.5 GHz。界面は IEC 60169-17、MIL-PRF-39012、DIN EN 122200。標準化された寸法では完全な 75 Ω は実現できない。嵌合 500 回以上）: https://www.rosenberger.com/product/tnc-50-o-75-o/
-- Rosenberger、RPC-TNC の製品案内（ねじロック、18 GHz まで。BNC 系列の界面に基づき、標準の TNC、50 Ω と 75 Ω の両方と相互嵌合する。インピーダンス 50 Ω。界面は IEC 61169-26。リターンロスは DC–18 GHz で 23 dB より大きい。嵌合 500 回以上。空気誘電体と PPE/PTFE のビーズ）: https://www.rosenberger.com/product/rpc-tnc/
+- Rosenberger、TNC 50 Ω / 75 Ω（BNC の特性と界面寸法に基づく。ねじのロックにより、BNC より高い環境負荷で使える、と書く。注は、展開を Threaded Neill Concelman と Thread Navy Connector の二つ書く。このページはそのどちらも採らない。50 Ω と 75 Ω の周波数と、完全な 75 Ω の文は、このサイトの TNC の 50 Ω と 75 Ω のページが読む）: https://www.rosenberger.com/product/tnc-50-o-75-o/
+- Rosenberger、RPC-TNC の製品案内（ねじロック、18 GHz まで。界面は IEC 61169-26。リターンロスは DC–18 GHz で 23 dB より大きい。50 Ω と 75 Ω との相互嵌合の文は、このサイトの TNC の 50 Ω と 75 Ω のページが読む）: https://www.rosenberger.com/product/rpc-tnc/
 - Rosenberger、RPC-TNC 技術資料 06-000-000_TD（プラグの F は 7/16-28 UNEF-2B、ジャックは 7/16-28 UNEF-2A。界面は IEC 61169-26。50 Ω、DC–18 GHz。推奨トルク 0.46–0.69 N·m、結合の試験トルク 1.70 N·m。振動は MIL-STD-202 Method 204 Condition D。衝撃は Method 213 Condition I。規格の混在は周波数の適合に問題が出うる。メスの誘電体が基準面を超えると、外導体が接触しないことがある、と注。図面は転載していない）: https://www.rosenberger.com/fileadmin/content/headquarter/Products_Services/TM/RPC-TNC/06-000-000_TD.pdf
 - Amphenol RF、TNC（ねじ。vibration resistance。50 Ω と 75 Ω。標準と逆極性。DC–11 GHz、拡張は DC–18 GHz。特徴の文は 11 GHz まで、ケーブルに依存。電気の表は 50 Ω、VSWR は DC–11 GHz で最大 1.3。振動は MIL-STD-202 Method 204 Test Condition B。衝撃は Method 213 Test Condition G。嵌合トルク 4–6 inch-pounds（0.51–0.67 N·m）。界面は MIL-STD-348。IP67 は選べる。ケーブルの例に RG-58、RG-142、RG-316。典型値で、すべてには当てはまらない、と注）: https://www.amphenolrf.com/en-us/products/rf-connectors/tnc-connectors/
 - Amphenol RF、RP-TNC（逆極性の界面は標準の TNC と嵌合しない。逆極性のオスはメス型の接触子。50 Ω、DC–11 GHz、拡張は DC–18 GHz。ねじ。嵌合トルク 4–6 inch-pounds（0.51–0.67 N·m）。振動は Method 204 Test Condition B）: https://www.amphenolrf.com/rf-connectors/rp-tnc-connectors.html
@@ -182,7 +176,7 @@ Connex のカタログは、逆極性は部品番号に RP、逆ねじは RT を
 - Amphenol、BNC カタログ（二本のスタッド、約四分の一回転。低い反射は 4 GHz まで、動作は 11 GHz まで。振動は MIL-STD-202 method 204、test cond. D）: https://media.digikey.com/pdf/Data%20Sheets/Amphenol%20PDFs/BNC_Catalog.pdf
 - Amphenol RF カタログ（結合の欄は、TNC が 7/16-28、BNC が bayonet。概要は、航空機とミサイルで極端な振動が要因となる用途向けに開発された、と書く。TNC の節は、50 Ω、DC–11 GHz、屋外と極端な振動。ねじの界面は、振動の強い用途で結合が外れないため、と書く）: https://amphenol.com.ar/wp-content/uploads/2020/11/Amphenol-RF-1.pdf
 - Rosenberger、BNC 50 Ω / 75 Ω（50 Ω は最大 10 GHz、最適 4 GHz。75 Ω は最大 4 GHz、最適 1 GHz）: https://www.rosenberger.com/product/bnc-50-o-75-o/
-- Connex、TNC カタログ（ねじ結合。50 Ω は 0–11 GHz、VSWR 最大 1.3。75 Ω は 0–1 GHz、VSWR は 1.05 + 0.1×f(GHz)。標準化された嵌合面では完全な 75 Ω は実現できない。1 GHz まではずれが実用上小さい。typical の SWR は 1 GHz で 1.15:1。50 Ω と 75 Ω は相互に嵌合する。プラグの D は 1.32–1.37 mm。アスタリスクの注は、中心コンタクト 0.053 インチ、true 75 Ω。逆極性は RP、逆ねじは RT。図面は転載していない）: https://www.farnell.com/datasheets/1681611.pdf
+- Connex、TNC カタログ（逆極性は部品番号に RP、逆ねじは RT。50 Ω と 75 Ω の行は、このサイトの TNC の 50 Ω と 75 Ω のページが読む。図面は転載していない）: https://www.farnell.com/datasheets/1681611.pdf
 - MIL-STD-202 Method 204D（1980年4月1日。Condition B は 15 g peak、およそ 10 Hz から 2,000 Hz、0.06 インチの両振幅か 15 g か小さい方。Condition D は 20 g peak、およそ 10 Hz から 2,000 Hz、0.06 インチの両振幅か 20 g か小さい方）: https://q-tech.com/wp-content/uploads/STD-202-204.pdf
 - Rosenberger、RPC-TNC トルクレンチ 06W021-000（二面幅 15 mm。ねじの呼び径の換算ではない）: https://products.rosenberger.com/_ocassets/db/06W021-000_DB.pdf
 - IEC 61169-8:2007（Webstore。題は 50 Ω の BNC。ピンの d は 1.32–1.37 mm。読みの詳細は、このサイトの BNC の 50 Ω と 75 Ω のページ）: https://webstore.iec.ch/en/publication/4753

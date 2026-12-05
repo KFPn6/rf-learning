@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "SMAとTNCの違いと使い分け"
-description: "SMAの1/4-36とTNCの7/16-28、外導体内径4.13mmと6.5mm、直接は嵌合しないこと、変換アダプタ、出典ごとの周波数とトルク、確認できた50Ωと75Ωの範囲を整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-11-23
+description: "SMAの1/4-36とTNCの7/16-28、外導体内径4.13mmと6.5mm、直接は嵌合しないこと、変換アダプタ、出典ごとの周波数とトルクを整理します。TNCの50Ωと75Ωの見分けは別ページです。値は学習用で、製品の保証値ではありません。"
+lastmod: 2026-12-05
 permalink: /learn/sma-tnc/
 ---
 
@@ -16,7 +16,7 @@ Rosenberger の市販 TNC の案内は、BNC の特性と界面寸法に基づ�
 
 ここにある数字は、公開の規格のプレビューと、メーカーの技術資料、計測器メーカーのアプリケーションノートから取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、資料が複数の周波数と、複数のトルクを置きます。平均して一つの上限にはしません。
 
-系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。ねじの SMA と、バヨネットの BNC は [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) です。同じ 6.5 mm の呼びで、バヨネットとねじを分ける組は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。N 型の 5/8-24 との違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。5/8-24 と 7/16-28 のあいだは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。このページは、どちらもねじである SMA と TNC のあいだです。BNC の 50 Ω と 75 Ω の見分けは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。TNC の 50 Ω と 75 Ω は、このページで確認できた範囲だけを書きます。BNC のピン径の見分けは写しません。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。SMA も TNC も、コネクタの呼びです。帯域名ではありません。
+系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。ねじの SMA と、バヨネットの BNC は [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) です。同じ 6.5 mm の呼びで、バヨネットとねじを分ける組は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。N 型の 5/8-24 との違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。5/8-24 と 7/16-28 のあいだは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。このページは、どちらもねじである SMA と TNC のあいだです。BNC の 50 Ω と 75 Ω の見分けは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。TNC の 50 Ω と 75 Ω の見分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、SMA と TNC のあいだの違いにとどめ、その表は写しません。BNC のピン径の見分けは写しません。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。SMA も TNC も、コネクタの呼びです。帯域名ではありません。
 
 ## 先に、確認できた違い
 
@@ -83,7 +83,7 @@ SMA 側で、このページが並べる行は次です。IEC 61169-15:2021 の�
 
 TNC 側の行は次です。IEC 61169-17:2022 の適用範囲は、11 GHz までです。Amphenol の現行ページは、DC–11 GHz、拡張設計は DC–18 GHz です。特徴の文は、11 GHz まで、ケーブルに依存する、とも書きます。仕様表の VSWR は、DC–11 GHz で最大 1.3 です。この電気の表のインピーダンスは 50 Ω です。FAQ は、標準を 11 GHz まで、拡張設計を 18 GHz まで、と書きます。11 と 18 を平均しません。特徴の「ケーブルに依存」を、表の拡張 18 GHz の注へは写しません。
 
-Rosenberger の市販 TNC は、50 Ω が最大 DC–10 GHz、最適 DC–4 GHz、75 Ω が最大 DC–4 GHz、最適 DC–1.5 GHz です。導入の行は、50 Ω を最大 10 GHz、75 Ω を最大 4 GHz で依頼に応じて、と書きます。依頼に応じて、を、75 Ω の行が無い、とは読みません。10 と 11、4 と 1.5 を、一つの TNC の上限にはしません。
+Rosenberger の市販 TNC は、50 Ω が最大 DC–10 GHz、最適 DC–4 GHz、75 Ω が最大 DC–4 GHz、最適 DC–1.5 GHz です。導入の行は、50 Ω を最大 10 GHz、75 Ω を最大 4 GHz で依頼に応じて、と書きます。依頼に応じて、を、75 Ω の行が無い、とは読みません。10 と 11、4 と 1.5 を、一つの TNC の上限にはしません。行の読み分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。
 
 18 GHz は、さらに別の行です。IEC 61169-26:2013 の適用範囲は、TNCA、50 Ω、ねじ結合、動作周波数の限度は 18 GHz まで、です。11 GHz を超える用途に勧める、とも書きます。Webstore の公開案内の要旨には、18 GHz まで、はあります。11 GHz を超える、という文は、その要旨にはありません。Rosenberger の RPC-TNC は、界面を IEC 61169-26、周波数を DC–18 GHz とします。Amphenol の拡張設計の 18 GHz を、IEC 61169-17 の 11 GHz の更新には読みません。RPC-TNC の 18 GHz を、市販 TNC の最適 4 GHz の更新にも読みません。SMA の 18 GHz を、TNC の 18 GHz の同じ行にも読みません。系列が違います。
 
@@ -95,15 +95,9 @@ Rosenberger の市販 TNC は、50 Ω が最大 DC–10 GHz、最適 DC–4 GHz�
 
 確認した SMA の資料は、50 Ω です。IEC 61169-15 の題、Rosenberger の技術資料と製品案内、1MA99 の節が、いずれも 50 Ω と書きます。このページは、SMA に 75 Ω が無い、とまでは書いていません。開いた資料の中心が 50 Ω だ、というところまでです。
 
-TNC には、50 Ω と 75 Ω を置く資料があります。IEC 61169-17 の題と、IEC 61169-26 の適用範囲は、どちらも 50 Ω です。開いたプレビューと、Webstore の要旨に、75 Ω の TNC を定める文は、このページでは見つかっていません。無い文を、規格が 75 Ω を禁じた、とも読みません。
+TNC には、50 Ω と 75 Ω を置く資料があります。IEC 61169-17 の題は 50 Ω です。この題だけを、75 Ω の定義には使いません。周波数、嵌合、見分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、その表を写しません。
 
-Amphenol の現行ページは、特徴に 50 Ω と 75 Ω がある、と書きます。電気の表のインピーダンスは 50 Ω です。VSWR の 1.3 は、DC–11 GHz の行です。75 Ω の周波数を、この 1.3 の行へは写しません。同じページに、75 Ω だけの周波数の行は、このページでは見つかっていません。無い行を、50 Ω の 11 GHz や 18 GHz で埋めません。
-
-Rosenberger の市販 TNC は、50 Ω と 75 Ω の両方を置きます。50 Ω の界面の案内も、75 Ω の界面の案内も、IEC 60169-17、MIL-PRF-39012、DIN EN 122200 です。75 Ω 専用の別番号を、その案内は挙げていません。同じ案内は、国際的に標準化された TNC の界面寸法では、完全な 75 Ω は実現できない、と書きます。周波数は、前の節の 10 GHz、4 GHz、1.5 GHz のままです。
-
-RPC-TNC の製品案内は、標準の TNC、50 Ω と 75 Ω の両方と相互嵌合する、と書きます。RPC-TNC 自身のインピーダンスの欄は 50 Ω です。嵌合できることを、電気的に同じ系統だ、とは読みません。18 GHz の行を、75 Ω の市販系列の最適 1.5 GHz へは写しません。
-
-50 Ω か 75 Ω かは、ねじが見えることだけでは決まりません。部品番号、刻印、データシートで分けます。BNC でピン径や誘電体の見え方をどう読むかは、このページでは書きません。[BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。境目の反射係数 0.2 を欄へ入れるなら [電卓]({{ '/learn/calculator/#reflect' | relative_url }}) です。0.2 を、1/4-36 と 7/16-28 の違いを表す数字には使いません。
+50 Ω か 75 Ω かは、ねじが見えることだけでは決まりません。部品番号、刻印、データシートで分けます。BNC でピン径や誘電体の見え方をどう読むかは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。境目の反射係数 0.2 を欄へ入れるなら [電卓]({{ '/learn/calculator/#reflect' | relative_url }}) です。0.2 を、1/4-36 と 7/16-28 の違いを表す数字には使いません。
 
 ## 用途と、着脱と、振動
 
@@ -193,13 +187,13 @@ Rosenberger の reverse の案内は、SMA、BNC、TNC の reverse を、規格�
 - 締付は、端の材料と系列の行です。SMA の 0.8–1.1 N·m、0.5 N·m、0.56 N·m、試験の 1.7 N·m と 0.6 N·m を、TNC の 0.46–0.69 N·m や 0.51–0.67 N·m と、一つの値にはしません。試験の 1.70 N·m を、推奨の嵌合トルクには読みません。製品案内の「以上」と、技術資料の「以下」も、一つの不等号にはしません。
 - 振動は、ねじという言葉と、試験条件の文字を、別々に見ます。開いた資料では、SMA の技術資料と RPC-TNC が Method 204 の Condition D、Amphenol の標準 TNC が Condition B です。この文字を、耐振動の順位にはしません。
 - 電力は、200 W @ 2 GHz と、316 W @ 1 GHz @ 25 °C を、別の行のまま見ます。一つの順位にはしません。
-- SMA の先が 3.5 mm、2.92 mm、RP-SMA、QMA のときは、それぞれのページの確認が先です。TNC の 75 Ω は、開いた資料の行だけを見ます。BNC の見分けは写しません。
+- SMA の先が 3.5 mm、2.92 mm、RP-SMA、QMA のときは、それぞれのページの確認が先です。TNC の 50 Ω と 75 Ω は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。BNC の見分けは写しません。
 
 ## 関連するページ
 
 - 結合、用途、トルクの早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。
 - バヨネットとの違いは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) と [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }})、5/8-24 との違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }})、5/8-24 と 7/16-28 は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。
-- 50 Ω と 75 Ω の式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }})、境目の 0.2 は [電卓]({{ '/learn/calculator/#reflect' | relative_url }})、BNC の見分けは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。
+- 50 Ω と 75 Ω の式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }})、境目の 0.2 は [電卓]({{ '/learn/calculator/#reflect' | relative_url }})、TNC の見分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }})、BNC の見分けは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。
 - 3.5 mm、2.92 mm は [互換のページ]({{ '/learn/sma-35-292-compat/' | relative_url }})、中心の入れ替えの考えは [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }})、クイックロックは [QMAとSMA]({{ '/learn/qma-sma/' | relative_url }})、別のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。
 - 締付の幅は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) と [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - 名前の話は [第10話]({{ '/manga/10-bnc-name/' | relative_url }}) と [第13話]({{ '/manga/13-sma-origin/' | relative_url }}) です。会話はフィクション演出です。短い定義は [用語集の TNC]({{ '/glossary/' | relative_url }}#tnc) です。

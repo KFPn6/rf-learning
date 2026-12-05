@@ -2,7 +2,7 @@
 layout: default
 title: "高周波・RF用語集（VSWR・特性インピーダンス・シールド・PIM）"
 description: "VSWR、リターンロス、特性インピーダンス、挿入損失、PIM、表皮効果、シールド、セミリジッドなど、高周波コネクタと同軸ケーブルの用語集です。短い定義であり、製品の保証値ではありません。"
-lastmod: 2026-12-04
+lastmod: 2026-12-05
 permalink: /glossary/
 ---
 
@@ -106,7 +106,7 @@ permalink: /glossary/
 
 <p class="term-en">TNC</p>
 
-ねじ結合の同軸コネクタです。IEC 61169-17:2022 の題は、外導体内径 6.5 mm、ねじ、50 Ω、type TNC で、動作周波数は 11 GHz までです。ねじの呼びは、別の資料が 7/16-28 UNEF と書きます。BNC のバヨネットとは、掛かり合う相手ではありません。標準の 11 GHz、拡張や TNCA の 18 GHz、市販系列の 4 GHz と 10 GHz は、一つの上限にしません。50 Ω と 75 Ω、振動試験の条件の文字、見分けは [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。ねじの呼びが 1/4-36 の SMA とも、掛かり合う相手ではありません。大きさ、周波数、トルク、アダプタは [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }}) です。5/8-24 の N 型とも、山は掛かり合いません。ねじ、大きさ、周波数、電力、屋外、アダプタは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。
+ねじ結合の同軸コネクタです。IEC 61169-17:2022 の題は、外導体内径 6.5 mm、ねじ、50 Ω、type TNC で、動作周波数は 11 GHz までです。ねじの呼びは、別の資料が 7/16-28 UNEF と書きます。BNC のバヨネットとは、掛かり合う相手ではありません。標準の 11 GHz、拡張や TNCA の 18 GHz、市販系列の 4 GHz と 10 GHz は、一つの上限にしません。50 Ω と 75 Ω の見分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。振動試験の条件の文字と、バヨネットとの違いは [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。ねじの呼びが 1/4-36 の SMA とも、掛かり合う相手ではありません。大きさ、周波数、トルク、アダプタは [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }}) です。5/8-24 の N 型とも、山は掛かり合いません。ねじ、大きさ、周波数、電力、屋外、アダプタは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。
 
 ## F型 {#f-type}
 
