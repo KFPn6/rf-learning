@@ -54,6 +54,7 @@
 - [TNCの50Ωと75Ωの違いと見分け方](https://kfpn6.github.io/rf-learning/learn/tnc-50-75/)
 - [SMAとTNCの違いと使い分け](https://kfpn6.github.io/rf-learning/learn/sma-tnc/)
 - [F型コネクタ（F型接栓）の種類と見分け方](https://kfpn6.github.io/rf-learning/learn/f-type/)
+- [F型とBNCの違いと使い分け](https://kfpn6.github.io/rf-learning/learn/f-bnc/)
 - [小型RFコネクタの比較と見分け方（MCX・MMCX・U.FL・SMP）](https://kfpn6.github.io/rf-learning/learn/small-rf-connectors/)
 - [同軸コネクタの使用周波数の上限（カットオフ・SMA・3.5mm・2.92mm）](https://kfpn6.github.io/rf-learning/learn/frequency-limit/)
 - [同軸ケーブルの種類一覧（RG-58・RG-316・セミリジッド・LMR-400）](https://kfpn6.github.io/rf-learning/learn/cable-types/)

@@ -2,7 +2,7 @@
 layout: default
 title: "TNCの50Ωと75Ωの違いと見分け方"
 description: "TNCの50Ωと75Ωの違いを、IEC 61169-17の題は50Ωであること、メーカー案内の75Ω、出典ごとの周波数、標準化された嵌合面と完全な75Ω、機械的な嵌合と電気の違い、部品番号での見分け、ケーブルの例で整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-05
+lastmod: 2026-12-06
 permalink: /learn/tnc-50-75/
 ---
 
@@ -14,7 +14,7 @@ TNC は、ねじ結合の同軸コネクタです。IEC 61169-17:2022 の題は�
 
 ここにある数字は、Webstore の公開案内と、公開プレビューの適用範囲と、メーカーの製品案内から取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、資料が複数の周波数を置きます。平均して一つの上限にはしません。規格の寸法表と、データシートの図は転載していません。
 
-ねじとバヨネットの違いは [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。バヨネットの 50 Ω と 75 Ω は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、ねじが共通でも嵌合してはいけない N 型は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。このページは、その二つの嵌合の文を、TNC の文としては写しません。5/8-24 との違いは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }})、1/4-36 との違いは [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }}) です。径と比誘電率の式、50 Ω と 75 Ω を一つの境目でつないだときの反射は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。その反射を欄へ入れる電卓は [電卓]({{ '/learn/calculator/#reflect' | relative_url }}) です。宅内の別のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。
+ねじとバヨネットの違いは [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。バヨネットの 50 Ω と 75 Ω は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、ねじが共通でも嵌合してはいけない N 型は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。このページは、その二つの嵌合の文を、TNC の文としては写しません。5/8-24 との違いは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }})、1/4-36 との違いは [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }}) です。径と比誘電率の式、50 Ω と 75 Ω を一つの境目でつないだときの反射は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。その反射を欄へ入れる電卓は [電卓]({{ '/learn/calculator/#reflect' | relative_url }}) です。宅内の別のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、バヨネットとの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。
 
 ## 先に、確認できた違い
 
@@ -224,7 +224,7 @@ N 型は、ねじです。そちらのページが置くのは、ねじが共通
 
 反射の式は、オームが違う境目の話です。どの系列でも、式の 0.2 は同じ計算です。嵌合してよいかは、系列の資料が先に書く語です。TNC で先に読むのは、Connex の相互嵌合、Rosenberger の「完全な 75 Ω は実現できない」、RPC-TNC の欄が 50 Ω のまま両方と相互嵌合する、です。
 
-F 型も 75 Ω のねじです。界面は別です。[F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。F 型を、75 Ω の TNC とは呼びません。
+F 型も 75 Ω のねじです。界面は別です。[F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。バヨネットの BNC との対は [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。F 型を、75 Ω の TNC や、75 Ω の BNC とは呼びません。
 
 ## 選定するときに見ること
 
@@ -243,7 +243,7 @@ F 型も 75 Ω のねじです。界面は別です。[F型コネクタ]({{ '/le
 - バヨネットで、嵌合ピン径の行を規格が並べる例は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、ねじが共通でも嵌合してはいけない例は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。
 - 5/8-24 との違いは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }})、1/4-36 との違いは [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }})、中心を入れ替えた呼びの考えは [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }}) です。
 - 径と比誘電率、境目の 0.2 は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }})、欄は [電卓]({{ '/learn/calculator/#reflect' | relative_url }}) です。
-- 結合の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、別のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。
+- 結合の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、別のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、バヨネットとの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。
 - ケーブルの題のオームは [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。短い定義は [用語集の TNC]({{ '/glossary/' | relative_url }}#tnc) です。
 
 ## 出典

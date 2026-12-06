@@ -2,7 +2,7 @@
 layout: default
 title: "高周波・RF用語集（VSWR・特性インピーダンス・シールド・PIM）"
 description: "VSWR、リターンロス、特性インピーダンス、挿入損失、PIM、表皮効果、シールド、セミリジッドなど、高周波コネクタと同軸ケーブルの用語集です。短い定義であり、製品の保証値ではありません。"
-lastmod: 2026-12-05
+lastmod: 2026-12-06
 permalink: /glossary/
 ---
 
@@ -100,7 +100,7 @@ permalink: /glossary/
 
 <p class="term-en">BNC</p>
 
-二本のスタッドで留めるバヨネットの同軸コネクタです。50 Ω と 75 Ω があります。現行の IEC 61169-8 と IEC 61169-63 では、嵌合ピン径の行がどちらも 1.32–1.37 mm です。機械的に嵌合しうることと、反射が残らないこととは別です。見分けと、混ぜたときの読み方は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。外導体内径の呼びが同じ 6.5 mm でも、ねじの TNC とはロックの相手ではありません。分けは [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。ねじの SMA とも、直接は嵌合しません。分けは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) です。名前の展開は [第10話]({{ '/manga/10-bnc-name/' | relative_url }}) です。
+二本のスタッドで留めるバヨネットの同軸コネクタです。50 Ω と 75 Ω があります。現行の IEC 61169-8 と IEC 61169-63 では、嵌合ピン径の行がどちらも 1.32–1.37 mm です。機械的に嵌合しうることと、反射が残らないこととは別です。見分けと、混ぜたときの読み方は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。外導体内径の呼びが同じ 6.5 mm でも、ねじの TNC とはロックの相手ではありません。分けは [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。ねじの SMA とも、直接は嵌合しません。分けは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) です。75 Ω のねじの F 型とも、界面は別です。分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。名前の展開は [第10話]({{ '/manga/10-bnc-name/' | relative_url }}) です。
 
 ## TNC {#tnc}
 
@@ -112,7 +112,7 @@ permalink: /glossary/
 
 <p class="term-en">type F／F型接栓</p>
 
-ねじ結合で、主に 75 Ω のケーブル網に使う同軸コネクタです。IEC 61169-24 の題が、type F です。差し込む側は、別の規格が type F-Quick と呼びます。テレビの案内では、ネジ式、プッシュ式、L 型、中継が分かれます。フィードスルーでは、ケーブルの芯線がオスの接触子になります。周波数の行は、1 GHz、2 GHz、3 GHz、6 GHz に分かれます。一つの上限にはしません。種類、S-5C-FB や S-4C-FB との関係、BNC・SMA・N型との違いは [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。
+ねじ結合で、主に 75 Ω のケーブル網に使う同軸コネクタです。IEC 61169-24 の題が、type F です。差し込む側は、別の規格が type F-Quick と呼びます。テレビの案内では、ネジ式、プッシュ式、L 型、中継が分かれます。フィードスルーでは、ケーブルの芯線がオスの接触子になります。周波数の行は、1 GHz、2 GHz、3 GHz、6 GHz に分かれます。一つの上限にはしません。種類、S-5C-FB や S-4C-FB との関係は [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、バヨネットの BNC との使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。F 型を、小さい BNC や、75 Ω の BNC とは呼びません。
 
 ## RP-SMA {#rp-sma}
 

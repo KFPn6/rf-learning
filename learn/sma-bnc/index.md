@@ -2,7 +2,7 @@
 layout: default
 title: "SMAとBNCの違いと使い分け"
 description: "SMAのねじ結合（資料の呼びは1/4-36 UNS）とBNCのバヨネットの違い、直接は嵌合しないこと、変換アダプタ、出典ごとの周波数、50Ωと75Ω、着脱とトルクの読み分けを整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-11-23
+lastmod: 2026-12-06
 permalink: /learn/sma-bnc/
 ---
 
@@ -176,6 +176,7 @@ BNC で確認できた数字は、別の種類です。IEC 61169-8 のゲージ�
 - 50 Ω と 75 Ω の見分けは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、式と境目の 0.2 は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) と [電卓]({{ '/learn/calculator/#reflect' | relative_url }}) です。
 - 3.5 mm、2.92 mm は [互換のページ]({{ '/learn/sma-35-292-compat/' | relative_url }})、中心の入れ替えは [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }})、クイックロックは [QMAとSMA]({{ '/learn/qma-sma/' | relative_url }}) です。
 - 締付の幅は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) と [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
+- 75 Ω のねじの F 型と、このバヨネットの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。F 型を、75 Ω の BNC とは呼びません。
 - 名前の話は [第10話]({{ '/manga/10-bnc-name/' | relative_url }}) と [第13話]({{ '/manga/13-sma-origin/' | relative_url }}) です。会話はフィクション演出です。短い定義は [用語集の BNC]({{ '/glossary/' | relative_url }}#bnc) です。
 
 ## 出典
