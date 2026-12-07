@@ -2,7 +2,7 @@
 layout: default
 title: "F型コネクタ（F型接栓）の種類と見分け方"
 description: "F型コネクタ（F型接栓）が75Ωのねじ結合であること、ネジ式・差込式（プッシュオン）・L型・中継の分かれ、5C-FB・4C-FB・S-5C-FBなどテレビ用同軸との関係、芯線の長さと締め付けと防水の注意を整理します。BNCとの使い分けは別ページです。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-06
+lastmod: 2026-12-07
 permalink: /learn/f-type/
 ---
 
@@ -14,7 +14,7 @@ F 型コネクタは、テレビのアンテナ線やケーブルテレビで名
 
 ここにある数字は、公開の規格のプレビューと、メーカー、業界団体の資料から取った学習用の目安です。個別の製品が保証する値ではありません。周波数も、締付も、中心導体の径も、資料が複数の行を置きます。平均して一つの仕様にはしません。
 
-系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。同じ 75 Ω でもバヨネットの例は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、ねじの F 型とバヨネットの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }})、ねじの呼びが違う 50 Ω の組は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }})、受信が同軸である話は [第4話]({{ '/manga/04-tv-coax/' | relative_url }}) です。会話はフィクション演出です。
+系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。同じ 75 Ω でもバヨネットの例は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、ねじの F 型とバヨネットの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }})、ねじの N 型との使い分けは [F型とN型]({{ '/learn/f-n/' | relative_url }})、ねじの呼びが違う 50 Ω の組は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }})、受信が同軸である話は [第4話]({{ '/manga/04-tv-coax/' | relative_url }}) です。会話はフィクション演出です。
 
 ## 先に、確認できたこと
 
@@ -127,13 +127,13 @@ L 型は、直角の形です。IEC 61169-24 は直角スタイルの行を置�
 
 F 型と BNC は、直接は嵌合しません。ねじとバヨネット、75 Ω 同士でも界面が違うこと、F 型を小さい BNC や 75 Ω の BNC と呼ばないこと、変換アダプタ、用途の重なり、見分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。このページは、その表を写しません。
 
-SMA との呼びの違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) と [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }})、N 型との違いは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }}) です。F 型を、小さい N 型とも呼びません。SMA の推奨トルクや、N 型の締付を、F 型へ写しません。F 型の締付は、次の節の行のままです。
+F 型と N 型も、どちらもねじでも、直接は嵌合しません。ねじの呼び、外導体内径の題、75 Ω の N 型との混同、変換アダプタは [F型とN型]({{ '/learn/f-n/' | relative_url }}) です。F 型を、小さい N 型や、75 Ω の N とは呼びません。このページは、その表を写しません。SMA との呼びの違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) と [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) です。SMA の推奨トルクや、N 型の締付を、F 型へ写しません。F 型の締付は、次の節の行のままです。
 
 ## 見分け方
 
 見るのは、結合と、中心と、ケーブルの表示です。
 
-ねじ式は、結合ナットが相手の外ねじに掛かります。Amphenol のカタログが書く呼びは 3/8-32 UNEF です。指で回し始めて山が噛み合わない相手は、その呼びの対ではありません。金色に見えることや、六角があることだけでは決まりません。SMA も N 型もねじで、プラグ側に六角がある資料があります。呼びの数字が違います。
+ねじ式は、結合ナットが相手の外ねじに掛かります。Amphenol のカタログが書く呼びは 3/8-32 UNEF です。指で回し始めて山が噛み合わない相手は、その呼びの対ではありません。金色に見えることや、六角があることだけでは決まりません。SMA も N 型もねじで、プラグ側に六角がある資料があります。呼びの数字が違います。N 型との呼びは [F型とN型]({{ '/learn/f-n/' | relative_url }}) です。
 
 差込式は、ナットを締め続けません。マスプロの案内はプッシュ式、プッシングと書きます。IEC の規格名は F-Quick です。F 型のねじポートに、プッシュ側を差せる製品があることと、プッシュ専用の受けにねじ側が付くことは別です。受けの形は、その製品の図を見ます。このページは、すべてのプッシュがすべての F 型ねじへ付く、とは書いていません。
 
@@ -162,7 +162,7 @@ IEC 61169-24 のオスとメスの注は、どちらも、誘電体が基準面�
 ## 関連するページ
 
 - 結合と周波数の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。
-- 75 Ω のバヨネットとの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }})、BNC の 50 Ω と 75 Ω は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、同じ呼びの外導体内径でねじの系列は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }})、そのねじの 50 Ω と 75 Ω は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }})、50 Ω のねじの組は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。F 型を、75 Ω の BNC や、75 Ω の TNC とは呼びません。
+- 75 Ω のバヨネットとの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }})、ねじの N 型との使い分けは [F型とN型]({{ '/learn/f-n/' | relative_url }})、BNC の 50 Ω と 75 Ω は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、同じ呼びの外導体内径でねじの系列は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }})、そのねじの 50 Ω と 75 Ω は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }})、50 Ω のねじの組は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。F 型を、75 Ω の BNC や、75 Ω の TNC や、75 Ω の N とは呼びません。
 - 径と比誘電率、50 Ω と 75 Ω を混ぜたときの反射は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
 - RG の呼びの並びは [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }})、締付の読み方は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - 短い定義は [用語集の F 型]({{ '/glossary/' | relative_url }}#f-type) です。受信の入口は [第4話]({{ '/manga/04-tv-coax/' | relative_url }}) です。

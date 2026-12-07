@@ -2,7 +2,7 @@
 layout: default
 title: "F型とBNCの違いと使い分け"
 description: "F型（F型接栓）のねじ結合とBNCのバヨネットの違い、直接は嵌合しないこと、75Ω同士でも界面が違うこと、変換アダプタ、出典ごとの周波数、フィードスルーとピン、用途の重なりを整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-06
+lastmod: 2026-12-07
 permalink: /learn/f-bnc/
 ---
 
@@ -14,7 +14,7 @@ F 型コネクタと BNC は、どちらも同軸コネクタです。日本語�
 
 ここにある数字は、公開の規格のプレビューと、メーカーの公開案内から取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、資料が複数の周波数と、複数の嵌合回数を置きます。平均して一つの上限や、一つの寿命にはしません。宅内の接栓の行と、計測・校正用品の行は、混ぜません。
 
-F 型そのもの（種類、テレビ用同軸との関係、芯線と締め付けと防水）は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。BNC の 50 Ω と 75 Ω の見分け、嵌合ピンの径、誘電体は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。このページは、両方があることと、その導線にとどめます。N 型との使い分けは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }})、SMA との使い分けは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }})、N 型と SMA のねじの違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。同じ 6.5 mm の呼びでねじにした TNC は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }})、その 50 Ω と 75 Ω は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。受信が同軸である話は [第4話]({{ '/manga/04-tv-coax/' | relative_url }}) です。会話はフィクション演出です。
+F 型そのもの（種類、テレビ用同軸との関係、芯線と締め付けと防水）は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。BNC の 50 Ω と 75 Ω の見分け、嵌合ピンの径、誘電体は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。このページは、両方があることと、その導線にとどめます。ねじの N 型との使い分けは [F型とN型]({{ '/learn/f-n/' | relative_url }})、N 型とこのバヨネットの使い分けは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }})、SMA との使い分けは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }})、N 型と SMA のねじの違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。F 型を、小さい N や、75 Ω の N とは呼びません。同じ 6.5 mm の呼びでねじにした TNC は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }})、その 50 Ω と 75 Ω は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、オームの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。受信が同軸である話は [第4話]({{ '/manga/04-tv-coax/' | relative_url }}) です。会話はフィクション演出です。
 
 ## 先に、確認できた違い
 
@@ -151,7 +151,7 @@ Amphenol の F 型アダプタの現行ページは、シリーズ内と、シ�
 
 同じ製品ページの下には、BNC のケーブルアッセンブリの案内が続きます。50 Ω のアッセンブリは 4 GHz まで、別の UltraFlex は 3 GHz まで、という文です。これはアッセンブリの行です。上のアダプタの 2 の代わりには読みません。
 
-開いた BNC カタログのアダプタの見出しは、BNC 同士のストレート、直角、パネル、ティー、バルクヘッドです。F 型への型番は、その見出しにはありません。無い型番を、カタログの節から作りません。シリーズをまたぐ案内は、上の現行ページの行です。N 型の案内が F 型への cross-series adapter を製品の列に置く、という文は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) にあります。その文を、このページの BNC との対の型番には読みません。
+開いた BNC カタログのアダプタの見出しは、BNC 同士のストレート、直角、パネル、ティー、バルクヘッドです。F 型への型番は、その見出しにはありません。無い型番を、カタログの節から作りません。シリーズをまたぐ案内は、上の現行ページの行です。N 型の案内が F 型への cross-series adapter を製品の列に置く、という対は [F型とN型]({{ '/learn/f-n/' | relative_url }}) です。その文を、このページの BNC との対の型番には読みません。
 
 <figure class="assembly">
   <svg viewBox="0 0 720 210" role="img" aria-labelledby="adaptTitle adaptDesc">
@@ -205,7 +205,7 @@ Amphenol の F 型アダプタの現行ページは、シリーズ内と、シ�
 - 結合と周波数の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限の読み分けは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。
 - F 型の種類、ケーブル、芯線、締付、防水は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。
 - BNC の 50 Ω と 75 Ω は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、同じ 6.5 mm でねじにした系列は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }})、その 50 Ω と 75 Ω は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。
-- SMA との違いは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }})、N 型との違いは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }})、ねじ同士は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。
+- SMA との違いは [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }})、N 型とこのバヨネットの違いは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }})、ねじの N 型との違いは [F型とN型]({{ '/learn/f-n/' | relative_url }})、ねじ同士の N 型と SMA は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。
 - 式と境目の計算は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) と [電卓]({{ '/learn/calculator/#reflect' | relative_url }})、反射の読み方は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。
 - 短い定義は [用語集の F 型]({{ '/glossary/' | relative_url }}#f-type) と [用語集の BNC]({{ '/glossary/' | relative_url }}#bnc) です。名前の話は [第10話]({{ '/manga/10-bnc-name/' | relative_url }})、受信の入口は [第4話]({{ '/manga/04-tv-coax/' | relative_url }}) です。会話はフィクション演出です。
 

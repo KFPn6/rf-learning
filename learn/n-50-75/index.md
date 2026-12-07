@@ -2,7 +2,7 @@
 layout: default
 title: "N型の50Ωと75Ωの違いと見分け方"
 description: "N型の50Ωと75Ωの違いを、外導体内径7mm、ねじ結合、共通のねじでも嵌合してはいけないこと、オスピンとメスソケット、使用周波数の目安、無線・計測と映像・放送の用途、BNCとの違いで整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-06
+lastmod: 2026-12-07
 permalink: /learn/n-50-75/
 ---
 
@@ -14,7 +14,7 @@ N 型は、ねじ結合の同軸コネクタです。IEC 61169-16:2006 の Webst
 
 ここにある数字は、Webstore の公開案内と、計測器メーカーのアプリケーションノートと、メーカーのシリーズ資料から取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、資料が複数の周波数を置きます。平均して一つの上限にはしません。ピン径のミリメートルは、資料で差があるため、このページでは転載しません。
 
-径と比誘電率の式、50 Ω と 75 Ω を一つの境目でつないだときの反射は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。SMA とのねじの呼び、外径、電力の行は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。バヨネットの 50 Ω と 75 Ω は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、宅内のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、バヨネットとの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。ねじの N 型とバヨネットの BNC の使い分けは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }}) です。同じねじでも山の違う TNC は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。50 Ω と 75 Ω の見分けは、このページのままです。名前の話は [第8話]({{ '/manga/08-paul-neill/' | relative_url }}) です。会話はフィクション演出です。
+径と比誘電率の式、50 Ω と 75 Ω を一つの境目でつないだときの反射は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。SMA とのねじの呼び、外径、電力の行は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。バヨネットの 50 Ω と 75 Ω は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、宅内のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、その F 型との使い分けは [F型とN型]({{ '/learn/f-n/' | relative_url }})、バヨネットとの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。ねじの N 型とバヨネットの BNC の使い分けは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }}) です。同じねじでも山の違う TNC は [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。50 Ω と 75 Ω の見分けは、このページのままです。名前の話は [第8話]({{ '/manga/08-paul-neill/' | relative_url }}) です。会話はフィクション演出です。
 
 ## 先に、確認できた違い
 
@@ -148,7 +148,7 @@ Radiall の導入は、シリーズの用途に、無線通信、民生と軍用
 
 Radiall の N 75 Ω の製品節は、ケーブルの例に RG59、RG62、RG6、RG11、RG179 を置きます。部品番号の表は転載していません。ケーブルの呼びが並ぶことを、映像・放送専用のコネクタだ、という文には読みません。コネクタのオームと、ケーブルのオームは、別の指定です。RG-59 の題の 75 Ω は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) が、ケーブルの仕様書から置いています。
 
-映像と放送で、このサイトが 75 Ω の界面として分けているのは、バヨネットの BNC と、宅内のねじの F 型です。N 型の 75 Ω を、その二つの言い換えにはしません。二つの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }})、F 型の周波数の区分は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。50 Ω と 75 Ω が線路として分かれる理由は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
+75 Ω の N 型と、宅内のねじの F 型は、どちらも 75 Ω でも界面が違います。直接は嵌合しません。F 型を、75 Ω の N とは呼びません。ねじの呼びと、変換アダプタは [F型とN型]({{ '/learn/f-n/' | relative_url }}) です。このページは、その表を写しません。F 型そのものは [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、バヨネットとの対は [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。50 Ω と 75 Ω が線路として分かれる理由は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
 
 ## BNC の 50 Ω と 75 Ω との違い
 
@@ -178,7 +178,7 @@ N 型は、ねじです。Rohde & Schwarz は、ねじ径が共通でも適合�
 - 50 Ω と 75 Ω は、嵌合する相手ではありません。Rohde & Schwarz は損傷、Radiall は接続面の破壊、と書きます。Webstore が互いに嵌合できると書くのは、50 Ω の三つの版のあいだです。
 - 周波数は、資料の行のまま置きます。Rohde & Schwarz の 50 Ω は通常型 11 GHz、精密型 18 GHz、75 Ω は 4 GHz です。Radiall の 50 Ω は標準が DC–11 GHz、N 18 GHz が DC–18 GHz、75 Ω は DC–1.5 GHz です。4 と 1.5、11 と 18 を、一つの上限にはしません。図の BNC の 4 GHz を、75 Ω の N の 4 GHz には読みません。
 - ピン径のミリメートルは、このページでは選んでいません。データシートの界面を、その製品の行として見ます。一つの幅へ平均した寸法では注文しません。
-- 用途は、測定器の案内の耐久性・耐候性・中型と、シリーズ資料の無線通信などの箇条を、別の文のまま見ます。映像と放送の 75 Ω は、[BNC]({{ '/learn/bnc-50-75/' | relative_url }}) と [F 型]({{ '/learn/f-type/' | relative_url }}) です。
+- 用途は、測定器の案内の耐久性・耐候性・中型と、シリーズ資料の無線通信などの箇条を、別の文のまま見ます。映像と放送の 75 Ω は、[BNC]({{ '/learn/bnc-50-75/' | relative_url }}) と [F 型]({{ '/learn/f-type/' | relative_url }}) です。75 Ω の N を、F 型の言い換えにはしません。対は [F型とN型]({{ '/learn/f-n/' | relative_url }}) です。
 - 電力は、Webstore の低から中、と、Radiall の N 18 GHz の中から高、を一つの語にはしません。ワットは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。
 - SMA や 7/16 へシリーズをまたぐときは、変換アダプタの両端と、アダプタ自身の周波数を見ます。50 Ω の N と 75 Ω の N のあいだを、ねじが共通だから直結、にはしません。
 
@@ -188,7 +188,7 @@ N 型は、ねじです。Rohde & Schwarz は、ねじ径が共通でも適合�
 - 径と比誘電率、混ぜた境目の反射は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
 - ねじの呼び、外径、電力、SMA との変換は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。バヨネットの BNC との使い分けは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }}) です。7/16-28 の TNC との使い分けは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。M29×1.5 の 7/16 との使い分けは [N型と7/16]({{ '/learn/n-7-16/' | relative_url }}) です。M20×1 の 4.3-10 との使い分けは [N型と4.3-10]({{ '/learn/n-43-10/' | relative_url }}) です。同じ M20×1 でも外導体内径が 9,5 mm の 4.1-9.5 との使い分けは [N型と4.1-9.5]({{ '/learn/n-41-95/' | relative_url }}) です。M10×0.75 の NEX10 との使い分けは [N型とNEX10]({{ '/learn/n-nex10/' | relative_url }}) です。このページは、50 Ω と 75 Ω の見分けのままです。
 - 結合と用途の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。
-- 宅内のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、バヨネットとの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。
+- 宅内のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }})、N 型との使い分けは [F型とN型]({{ '/learn/f-n/' | relative_url }})、バヨネットとの使い分けは [F型とBNC]({{ '/learn/f-bnc/' | relative_url }}) です。
 - 短い定義は [用語集の N 型]({{ '/glossary/' | relative_url }}#n-type) です。名前の経緯は [第8話]({{ '/manga/08-paul-neill/' | relative_url }}) です。
 
 ## 出典
