@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "第10話　BNCコネクタの名前の由来"
-description: "偉人シリーズ第4話。BNCの名前を、Amphenolの資料にあるBayonet Neill Concelman、1958年の裁判認定にあるBaby Neil Constant、別の用語集に出るBritish Naval Connectorの範囲で、ミナとケンの会話にします。発明者とは断定しません。"
-lastmod: 2026-11-09
+description: "偉人シリーズ第4話。BNCコネクタの名前の由来を、Bayonet Neill Concelman、Baby Neil Constant、British Naval Connectorの範囲で会話にします。発明者とは断定しません。"
+lastmod: 2026-12-09
 permalink: /manga/10-bnc-name/
 ---
 
