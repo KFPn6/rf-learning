@@ -1,0 +1,76 @@
+<div class="calc" id="cable-calc" markdown="0">
+  <div class="calc-grid">
+    <div class="calc-field">
+      <label for="cable-id">ケーブル</label>
+      <select id="cable-id" name="cable-id">
+        <option value="rg58">RG-58（RG_58_C/U）</option>
+        <option value="rg174">RG-174（RG_174_/U）</option>
+        <option value="rg316">RG-316（RG_316_/U）</option>
+        <option value="rg402">RG-402 セミリジッド（SR_141_TP_M17）</option>
+        <option value="sucoform141">ハンドフォーマブル（SUCOFORM 141）</option>
+        <option value="lmr400">LMR-400</option>
+        <option value="3d-2v">3D-2V（標準減衰量）</option>
+        <option value="5d-2v">5D-2V（標準減衰量）</option>
+        <option value="custom">係数を手入力</option>
+      </select>
+    </div>
+    <div class="calc-field">
+      <label for="cable-freq">周波数</label>
+      <div class="calc-row">
+        <input id="cable-freq" name="cable-freq" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 900">
+        <select id="cable-freq-unit" name="cable-freq-unit" aria-label="周波数の単位">
+          <option value="MHz">MHz</option>
+          <option value="GHz">GHz</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-field">
+      <label for="cable-length">長さ</label>
+      <div class="calc-row">
+        <input id="cable-length" name="cable-length" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 10">
+        <select id="cable-length-unit" name="cable-length-unit" aria-label="長さの単位">
+          <option value="m">m</option>
+          <option value="ft">ft</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <div id="cable-custom" class="calc-custom" hidden>
+    <p>減衰 = a×√f + b×f です。a と b は、選んだ単位のまま入れてください。上限を空にすると、上限の内外は判定しません。</p>
+    <div class="calc-grid">
+      <div class="calc-field">
+        <label for="cable-a">√f の係数 a</label>
+        <input id="cable-a" name="cable-a" type="text" inputmode="decimal" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="calc-field">
+        <label for="cable-b">f の係数 b</label>
+        <input id="cable-b" name="cable-b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="calc-field">
+        <label for="cable-formula-f">式の中の f の単位</label>
+        <select id="cable-formula-f" name="cable-formula-f">
+          <option value="MHz">MHz</option>
+          <option value="GHz" selected>GHz</option>
+        </select>
+      </div>
+      <div class="calc-field">
+        <label for="cable-formula-att">a と b が表す減衰の単位</label>
+        <select id="cable-formula-att" name="cable-formula-att">
+          <option value="dB/m" selected>dB/m</option>
+          <option value="dB/100m">dB/100 m</option>
+          <option value="dB/100ft">dB/100 ft</option>
+        </select>
+      </div>
+      <div class="calc-field">
+        <label for="cable-formula-max">この式の上限周波数（空でも計算します）</label>
+        <input id="cable-formula-max" name="cable-formula-max" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="f と同じ単位">
+      </div>
+    </div>
+  </div>
+  <div class="calc-actions">
+    <button type="button" class="button button-secondary" id="cable-example">例: LMR-400、900 MHz、10 m</button>
+  </div>
+  <p class="calc-error" id="cable-error" role="alert" hidden></p>
+  <p class="calc-summary" id="cable-summary" aria-live="polite"></p>
+  <noscript><p>計算には JavaScript が必要です。係数と範囲は上の表に書いてあります。</p></noscript>
+</div>

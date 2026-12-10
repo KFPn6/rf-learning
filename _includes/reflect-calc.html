@@ -1,0 +1,30 @@
+<div class="calc" id="reflect-calc" markdown="0">
+  <div class="calc-grid">
+    <div class="calc-field">
+      <label for="vswr">VSWR</label>
+      <input id="vswr" name="vswr" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 1.5">
+    </div>
+    <div class="calc-field">
+      <label for="rl">リターンロス（dB）</label>
+      <input id="rl" name="rl" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 13.98">
+    </div>
+    <div class="calc-field">
+      <label for="gamma">反射係数の絶対値 &#124;Γ&#124;</label>
+      <input id="gamma" name="gamma" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 0.2">
+    </div>
+    <div class="calc-field">
+      <label for="mismatch">ミスマッチ損失（dB）</label>
+      <input id="mismatch" name="mismatch" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 0.177">
+    </div>
+    <div class="calc-field">
+      <label for="reflected">反射電力（%）</label>
+      <input id="reflected" name="reflected" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 4">
+    </div>
+  </div>
+  <div class="calc-actions">
+    <button type="button" class="button button-secondary" id="reflect-example">例: VSWR 1.5 を入れる</button>
+  </div>
+  <p class="calc-error" id="reflect-error" role="alert" hidden></p>
+  <p class="calc-summary" id="reflect-summary" aria-live="polite"></p>
+  <noscript><p>計算には JavaScript が必要です。式は上に書いてあります。</p></noscript>
+</div>

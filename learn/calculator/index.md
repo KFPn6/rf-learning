@@ -32,36 +32,7 @@ VSWR = (1 + &#124;Γ&#124;) / (1 − &#124;Γ&#124;)
 
 VSWR が 1 のとき &#124;Γ&#124; は 0 で、リターンロスは無限大に相当します。&#124;Γ&#124; が 1 のとき、VSWR とミスマッチ損失は無限大に相当し、リターンロスは 0 dB、反射電力は 100% です。リターンロスは正の dB で入れます。成績表が S11 を負の dB で書いているときは、符号を除いた大きさを入れてください。
 
-<div class="calc" id="reflect-calc" markdown="0">
-  <div class="calc-grid">
-    <div class="calc-field">
-      <label for="vswr">VSWR</label>
-      <input id="vswr" name="vswr" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 1.5">
-    </div>
-    <div class="calc-field">
-      <label for="rl">リターンロス（dB）</label>
-      <input id="rl" name="rl" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 13.98">
-    </div>
-    <div class="calc-field">
-      <label for="gamma">反射係数の絶対値 &#124;Γ&#124;</label>
-      <input id="gamma" name="gamma" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 0.2">
-    </div>
-    <div class="calc-field">
-      <label for="mismatch">ミスマッチ損失（dB）</label>
-      <input id="mismatch" name="mismatch" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 0.177">
-    </div>
-    <div class="calc-field">
-      <label for="reflected">反射電力（%）</label>
-      <input id="reflected" name="reflected" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 4">
-    </div>
-  </div>
-  <div class="calc-actions">
-    <button type="button" class="button button-secondary" id="reflect-example">例: VSWR 1.5 を入れる</button>
-  </div>
-  <p class="calc-error" id="reflect-error" role="alert" hidden></p>
-  <p class="calc-summary" id="reflect-summary" aria-live="polite"></p>
-  <noscript><p>計算には JavaScript が必要です。式は上に書いてあります。</p></noscript>
-</div>
+{% include reflect-calc.html %}
 
 どれか一つの欄へ数値を入れると、残りの欄が更新されます。表示は、VSWR と &#124;Γ&#124; が小数第 4 位、リターンロスが小数第 2 位、ミスマッチ損失が小数第 3 位、反射電力が小数第 2 位の四捨五入です。末尾の 0 は、VSWR と &#124;Γ&#124; では省きます。VSWR 1.5 は、リターンロス 13.98 dB、&#124;Γ&#124; = 0.2、ミスマッチ損失 0.177 dB、反射電力 4.00% です。換算表の同じ行は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) にあります。
 
@@ -75,99 +46,11 @@ VSWR が 1 のとき &#124;Γ&#124; は 0 で、リターンロスは無限大�
 
 同じ呼びでも、中心導体や外被が違えば減衰は違います。RG-58 のプリセットは、HUBER+SUHNER の RG_58_C/U です。Times Microwave Systems の整理表にある M17/28-RG58 の 1 GHz とは、別の数字です。呼びの読み分けは [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。RG-174、RG-316、RG-58 を外径と温度と並べるページは [RG-174・RG-316・RG-58]({{ '/learn/rg-174-316-58/' | relative_url }}) です。LMR-200、LMR-240、LMR-400 を外径と減衰と曲げ半径で並べるページは [LMR-200・LMR-240・LMR-400]({{ '/learn/lmr-200-240-400/' | relative_url }}) です。この電卓のプリセットにあるのは LMR-400 です。LMR-200 と LMR-240 の係数は、そのページにあり、ここのプリセットには入っていません。
 
-<div class="table-scroll" markdown="1">
-
-| プリセット | 計算に使う値 | 範囲 |
-| --- | --- | --- |
-| RG-58（RG_58_C/U） | 0.3455√f + 0.2373f dB/m。f は GHz | 0.10–1.0 GHz |
-| RG-174（RG_174_/U） | 0.888√f + 0.034f dB/m。f は GHz | 0.10–1.0 GHz |
-| RG-316（RG_316_/U） | 0.7727√f + 0.0972f dB/m。f は GHz | 0.20–3.0 GHz |
-| RG-402 セミリジッド（SR_141_TP_M17） | 0.32544√f + 0.03967f dB/m。f は GHz | 0.20–33 GHz |
-| ハンドフォーマブル（SUCOFORM 141） | 0.355√f + 0.04f dB/m。f は GHz | 0.20–33 GHz |
-| LMR-400 | 0.122290√f + 0.000260f dB/100 ft。f は MHz | 30–8000 MHz |
-| 3D-2V | 10 MHz は 47、400 MHz は 309、900 MHz は 471 dB/km。あいだは対数補間 | 10–900 MHz |
-| 5D-2V | 10 MHz は 27、400 MHz は 183、900 MHz は 281 dB/km。あいだは対数補間 | 10–900 MHz |
-
-</div>
+{% include cable-preset-table.html %}
 
 長さの単位をフィートにしたときは、1 ft = 0.3048 m でメートルへ直してから掛けます。100 ft = 30.48 m です。
 
-<div class="calc" id="cable-calc" markdown="0">
-  <div class="calc-grid">
-    <div class="calc-field">
-      <label for="cable-id">ケーブル</label>
-      <select id="cable-id" name="cable-id">
-        <option value="rg58">RG-58（RG_58_C/U）</option>
-        <option value="rg174">RG-174（RG_174_/U）</option>
-        <option value="rg316">RG-316（RG_316_/U）</option>
-        <option value="rg402">RG-402 セミリジッド（SR_141_TP_M17）</option>
-        <option value="sucoform141">ハンドフォーマブル（SUCOFORM 141）</option>
-        <option value="lmr400">LMR-400</option>
-        <option value="3d-2v">3D-2V（標準減衰量）</option>
-        <option value="5d-2v">5D-2V（標準減衰量）</option>
-        <option value="custom">係数を手入力</option>
-      </select>
-    </div>
-    <div class="calc-field">
-      <label for="cable-freq">周波数</label>
-      <div class="calc-row">
-        <input id="cable-freq" name="cable-freq" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 900">
-        <select id="cable-freq-unit" name="cable-freq-unit" aria-label="周波数の単位">
-          <option value="MHz">MHz</option>
-          <option value="GHz">GHz</option>
-        </select>
-      </div>
-    </div>
-    <div class="calc-field">
-      <label for="cable-length">長さ</label>
-      <div class="calc-row">
-        <input id="cable-length" name="cable-length" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="例: 10">
-        <select id="cable-length-unit" name="cable-length-unit" aria-label="長さの単位">
-          <option value="m">m</option>
-          <option value="ft">ft</option>
-        </select>
-      </div>
-    </div>
-  </div>
-  <div id="cable-custom" class="calc-custom" hidden>
-    <p>減衰 = a×√f + b×f です。a と b は、選んだ単位のまま入れてください。上限を空にすると、上限の内外は判定しません。</p>
-    <div class="calc-grid">
-      <div class="calc-field">
-        <label for="cable-a">√f の係数 a</label>
-        <input id="cable-a" name="cable-a" type="text" inputmode="decimal" autocomplete="off" spellcheck="false">
-      </div>
-      <div class="calc-field">
-        <label for="cable-b">f の係数 b</label>
-        <input id="cable-b" name="cable-b" type="text" inputmode="decimal" autocomplete="off" spellcheck="false">
-      </div>
-      <div class="calc-field">
-        <label for="cable-formula-f">式の中の f の単位</label>
-        <select id="cable-formula-f" name="cable-formula-f">
-          <option value="MHz">MHz</option>
-          <option value="GHz" selected>GHz</option>
-        </select>
-      </div>
-      <div class="calc-field">
-        <label for="cable-formula-att">a と b が表す減衰の単位</label>
-        <select id="cable-formula-att" name="cable-formula-att">
-          <option value="dB/m" selected>dB/m</option>
-          <option value="dB/100m">dB/100 m</option>
-          <option value="dB/100ft">dB/100 ft</option>
-        </select>
-      </div>
-      <div class="calc-field">
-        <label for="cable-formula-max">この式の上限周波数（空でも計算します）</label>
-        <input id="cable-formula-max" name="cable-formula-max" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="f と同じ単位">
-      </div>
-    </div>
-  </div>
-  <div class="calc-actions">
-    <button type="button" class="button button-secondary" id="cable-example">例: LMR-400、900 MHz、10 m</button>
-  </div>
-  <p class="calc-error" id="cable-error" role="alert" hidden></p>
-  <p class="calc-summary" id="cable-summary" aria-live="polite"></p>
-  <noscript><p>計算には JavaScript が必要です。係数と範囲は上の表に書いてあります。</p></noscript>
-</div>
+{% include cable-calc.html %}
 
 残る電力の比は 10^(−L/10) です。L はこの電卓が出した減衰（正の dB）です。3D-2V と 5D-2V の最大は、カタログの備考では標準値の 115% 以下です。電卓が出すのは標準値の側であり、最大値ではありません。補間した周波数は、カタログにその行が無い概算です。
 
@@ -188,4 +71,4 @@ VSWR が 1 のとき &#124;Γ&#124; は 0 で、リターンロスは無限大�
 - 50 Ω 充実型同軸ケーブルの周波数特性表（3D-2V の標準減衰量は 10 MHz で 47 dB/km、400 MHz で 309 dB/km、900 MHz で 471 dB/km。5D-2V は 10 MHz で 27 dB/km、400 MHz で 183 dB/km、900 MHz で 281 dB/km。特性インピーダンスは 50±2 Ω。備考は、減衰量の最大値は標準値の 115% 以下。PDF のテキストには発行者名が無いため、社名は書いていません）: https://e431.jp/catalog/catalog-L4339.pdf
 - NIST、“U.S. Survey Foot”（1 foot = 0.3048 meter exactly。このページの 100 ft = 30.48 m は、その 100 倍）: https://www.nist.gov/pml/us-surveyfoot
 
-<script src="{{ '/assets/js/rf-calculator.js' | relative_url }}" defer></script>
+{% include rf-calculator-script.html %}

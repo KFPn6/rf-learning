@@ -2,7 +2,7 @@
 layout: default
 title: "同軸ケーブルの損失と減衰量の計算（dB/m・挿入損失）"
 description: "同軸ケーブルの減衰量と挿入損失を、dB/mとdB/100mの読み方、長さと周波数の計算例、表皮効果と誘電損失で整理します。値は学習用の例です。"
-lastmod: 2026-11-11
+lastmod: 2026-12-10
 permalink: /learn/cable-loss/
 ---
 
@@ -89,6 +89,14 @@ Rohde & Schwarz は、損失の dB が長さに比例し、長さが 2 倍なら
 </div>
 
 50 m は 25 m の 2 倍の長さで、dB も 6.40 と 3.20 で 2 倍です。残る電力は、0.4786 の二乗で 0.2291 です。25 m で既に半分を切り、50 m ではおよそ 23% です。この表は、そのデータシートの 900 MHz、VSWR = 1.0、+25 °C の行からの計算です。1 GHz の行は、同じシートの減衰表にありません。表にない周波数を、掲載値としては書きません。
+
+## 係数から概算する
+
+公開されている式と掲載点で、周波数と長さから減衰を概算できます。係数と範囲は次の表です。掲載範囲の外は計算しません。
+
+{% include cable-preset-table.html %}
+
+{% include cable-calc.html %}
 
 ## 周波数を変える
 
@@ -187,3 +195,5 @@ Rohde & Schwarz は、損失の dB が長さに比例し、長さが 2 倍なら
 - HUBER+SUHNER、SUCOFORM_141_CU_LSFH-01 データシート（文書 PIM-P685、公開日 2026-10-02。50 Ω ±2 Ω、PTFE、外部導体の外径 3.58 mm、典型減衰は a×√f + b×f、a = 0.355、b = 0.04、f は GHz、dB/m。1 GHz で 0.395、4 GHz で 0.870、10 GHz で 1.523。海面、周囲 25 °C。保証ではなく情報、と書く）: https://www.hubersuhner.com/Asset/eyJpZGVudGlmaWVyIjoxMTYzODQsInR5cGUiOiJhc3NldCJ9/oY2lirjkWRT8u-dB/H%2BS_SUCOFORM_141_CU_LSFH-01_EN.PDF
 - Rosenberger、SMA 技術資料 32-000-000_TD（50 Ω、DC–18 GHz。挿入損失 ≤ 0.04 × √f [GHz] dB。値はケーブル、組立、工作で変わりうる、と書く。図面は転載していない）: https://www.rosenberger.com/fileadmin/content/headquarter/Products_Services/COM/SMA/32-000-000_TD_01.pdf
 - Axon、マイクロ波同軸アッセンブリのカタログ（温度、振動、曲げで位相が動く。最小曲げ半径の説明）: https://www.axon-cable.com/publications/axon-microwave-coaxial-assemblies_cg.pdf
+
+{% include rf-calculator-script.html %}

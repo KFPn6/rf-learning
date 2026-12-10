@@ -2,7 +2,7 @@
 layout: default
 title: "VSWR・リターンロス・反射係数の変換表と計算式"
 description: "同軸ケーブルのVSWR、リターンロス（dB）、反射係数の変換表と計算式です。挿入損失との違いも整理します。値は学習用で、個別製品の保証値ではありません。"
-lastmod: 2026-11-04
+lastmod: 2026-12-10
 permalink: /learn/vswr-return-loss/
 ---
 
@@ -86,6 +86,10 @@ Microwaves101 は、正しい形のリターンロスは正の数になる、と
 
 この表は、一つの基準面での反射の読み替えです。表に無い VSWR は [電卓]({{ '/learn/calculator/#reflect' | relative_url }}) で換算できます。周波数を変えると &#124;Γ&#124; は変わります。ケーブルの長さで増える減衰とは、別の数字です。
 
+表に無い値は、次の欄でも換算できます。
+
+{% include reflect-calc.html %}
+
 ## 挿入損失
 
 挿入損失は、アッセンブリを経路に入れたことで、先へ届く信号がどれだけ減るかです。Rohde & Schwarz は、同軸ケーブルが信号を弱めることをケーブル損失、または挿入損失と呼び、長さと周波数の関数である、と書いています。両端を計測器につないだ透過の測定（S21）として読むことが多い、とも書いています。
@@ -119,3 +123,5 @@ Microwaves101 は、正しい形のリターンロスは正の数になる、と
 - Microwaves101、“Voltage standing wave ratio (VSWR)”（Γ = (ZL − Z0)/(ZL + Z0)。&#124;Γ&#124; の二乗は反射した波の電力。VSWR = (1+&#124;Γ&#124;)/(1−&#124;Γ&#124;)。リターンロス = −20 log(&#124;Γ&#124;) で、正しい形は正の数。&#124;S11&#124; でも同じ形）: https://www.microwaves101.com/encyclopedias/voltage-standing-wave-ratio-vswr
 - Rohde & Schwarz、“How to measure cable loss”（ケーブル損失は挿入損失とも呼ばれ、長さに比例し、長さが 2 倍なら損失も 2 倍。周波数との関係は直線ではなく、高いほど損失が大きくなりやすい。仕様はメーカーが dB/m や dB/ft で示す。透過は S21。不連続は、測定される損失を増やしうる）: https://www.rohde-schwarz.com/us/products/test-and-measurement/essentials-test-equipment/spectrum-analyzers/how-to-measure-cable-loss_258130.html
 - Analog Devices、“Impact of Cable Losses”（表皮効果による損失は低い周波数側、誘電体損失は高い周波数側で支配的。表皮効果では、単位長さの抵抗が周波数の平方根とともに増える。同記事のケーブル別の数値表は、このページへ転載していない）: https://www.analog.com/en/resources/technical-articles/impact-of-cable-losses.html
+
+{% include rf-calculator-script.html %}
