@@ -2,7 +2,7 @@
 layout: default
 title: "同軸ケーブルの損失と減衰量の計算（dB/m・挿入損失）"
 description: "同軸ケーブルの減衰量と挿入損失を、dB/mとdB/100mの読み方、長さと周波数の計算例、表皮効果と誘電損失で整理します。値は学習用の例です。"
-lastmod: 2026-12-10
+lastmod: 2026-12-11
 permalink: /learn/cable-loss/
 ---
 
@@ -11,8 +11,6 @@ permalink: /learn/cable-loss/
 # 同軸ケーブルの損失と減衰量の計算（dB/m・挿入損失）
 
 同軸ケーブルの減衰量が、周波数、長さ、太さ、誘電体、導体でどう変わるかを、一ページにまとめます。dB/m と dB/100 m の読み方、dB の足し算、長さと周波数を変えた計算例、高い周波数で損失が増える理由の入口です。公開資料の式と、データシートの行から組み立てた学習用の読み方であり、個別の製品が保証する値ではありません。条件と、使う周波数の行は、各メーカーのデータシートが定めます。
-
-短い定義は [用語集]({{ '/glossary/' | relative_url }}#insertion-loss) です。反射係数、VSWR、リターンロスとの切り分けは [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。呼びごとの減衰の概数は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。RG-174、RG-316、RG-58 を同じ資料の行で並べた読み分けは [RG-174・RG-316・RG-58]({{ '/learn/rg-174-316-58/' | relative_url }}) です。LMR-200、LMR-240、LMR-400 を同じデータシートの行で並べた読み分けは [LMR-200・LMR-240・LMR-400]({{ '/learn/lmr-200-240-400/' | relative_url }}) です。特性インピーダンスが径と比誘電率で決まることは [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。組み上がった一本の検査の置き場所は [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }})、挿入損失をどう測るかの概略は [検査と測定]({{ '/learn/assembly-testing/' | relative_url }}) です。計測器の入口は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) です。周波数と長さを入れて減衰の概算を出す電卓は [VSWR・リターンロス変換と反射係数・同軸ケーブル損失の計算]({{ '/learn/calculator/#cable' | relative_url }}) です。
 
 ## 減衰量と挿入損失
 
@@ -178,6 +176,10 @@ Rohde & Schwarz は、損失の dB が長さに比例し、長さが 2 倍なら
 位相の安定と、曲げは、損失が許容に入っていても別に見ます。曲げや損傷は、測定される損失を増やしうる、と Rohde & Schwarz は書いています。Axon のカタログは、温度、振動、曲げで位相が動く、と書いています。最小曲げ半径より小さく潰すと、形の仕様から外れます。半径の読み分けは [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }}) です。曲げても位相と振幅が動きにくいことを、製品が別に保証する例は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) の位相安定の節です。温度と曲げで位相が動く理由、ppm と度の読み方は [同軸ケーブルの位相安定性]({{ '/learn/phase-stability/' | relative_url }}) です。低損失の給電線と、試験用の位相安定ケーブルは、外径も誘電体も、図面の要求も違います。
 
 成績表の挿入損失は、その一本を測った値を見てください。このページの足し算は、データシートの行から予算を見積もる入口です。
+
+## 関連するページ
+
+短い定義は [用語集]({{ '/glossary/' | relative_url }}#insertion-loss) です。反射係数、VSWR、リターンロスとの切り分けは [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。呼びごとの減衰の概数は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。RG-174、RG-316、RG-58 を同じ資料の行で並べた読み分けは [RG-174・RG-316・RG-58]({{ '/learn/rg-174-316-58/' | relative_url }}) です。LMR-200、LMR-240、LMR-400 を同じデータシートの行で並べた読み分けは [LMR-200・LMR-240・LMR-400]({{ '/learn/lmr-200-240-400/' | relative_url }}) です。特性インピーダンスが径と比誘電率で決まることは [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。組み上がった一本の検査の置き場所は [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }})、挿入損失をどう測るかの概略は [検査と測定]({{ '/learn/assembly-testing/' | relative_url }}) です。計測器の入口は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) です。周波数と長さを入れて減衰の概算を出す電卓は [VSWR・リターンロス変換と反射係数・同軸ケーブル損失の計算]({{ '/learn/calculator/#cable' | relative_url }}) です。
 
 ## 出典
 

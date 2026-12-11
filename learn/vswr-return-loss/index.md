@@ -2,7 +2,7 @@
 layout: default
 title: "VSWR・リターンロス・反射係数の変換表と計算式"
 description: "同軸ケーブルのVSWR、リターンロス（dB）、反射係数の変換表と計算式です。挿入損失との違いも整理します。値は学習用で、個別製品の保証値ではありません。"
-lastmod: 2026-12-10
+lastmod: 2026-12-11
 permalink: /learn/vswr-return-loss/
 ---
 
@@ -11,8 +11,6 @@ permalink: /learn/vswr-return-loss/
 # VSWR・リターンロス・反射係数の変換表と計算式
 
 同軸ケーブルアッセンブリの成績表で、先に名前が出る指標を、一ページにまとめます。反射の側が、反射係数、VSWR、リターンロスです。先へ届く信号がどれだけ減るかが、挿入損失です。公開資料の式から組み立てた学習用の読み方であり、個別製品の保証値ではありません。
-
-短い定義は [用語集]({{ '/glossary/' | relative_url }}) です。特性インピーダンスそのものの式と、50 Ω と 75 Ω を直接つないだときの 0.2 は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。数字の行だけを引くなら [数値早見]({{ '/learn/quick-reference/' | relative_url }}) です。呼びごとの減衰の概数は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。dB/m の読み方と、長さ・周波数の計算例は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。欄に数値を入れてほかの指標へ換算する電卓は [VSWR・リターンロス変換と反射係数・同軸ケーブル損失の計算]({{ '/learn/calculator/#reflect' | relative_url }}) です。高い周波数で別のモードが立つと、反射の読みも乱れます。その上限の入口は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。大きさと位相を円の上で見る入口は [第12話]({{ '/manga/12-smith-chart/' | relative_url }}) です。会話はフィクション演出です。
 
 ## 反射係数
 
@@ -114,6 +112,10 @@ Microwaves101 は、正しい形のリターンロスは正の数になる、と
 - VSWR が良くても、挿入損失が小さいとは限りません。
 
 系列ごとの周波数の目安は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。SMA 同士の誘電体の隙間と、SMA・3.5 mm・2.92 mm を混ぜた界面の反射は [互換のページ]({{ '/learn/sma-35-292-compat/' | relative_url }}) です。50 Ω と 75 Ω の BNC を混ぜた境目は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。中心がつながらない RP-SMA の誤嵌合は、このページでは VSWR の数値にしていません。[SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }}) です。
+
+## 関連するページ
+
+短い定義は [用語集]({{ '/glossary/' | relative_url }}) です。特性インピーダンスそのものの式と、50 Ω と 75 Ω を直接つないだときの 0.2 は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。数字の行だけを引くなら [数値早見]({{ '/learn/quick-reference/' | relative_url }}) です。呼びごとの減衰の概数は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。dB/m の読み方と、長さ・周波数の計算例は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。欄に数値を入れてほかの指標へ換算する電卓は [VSWR・リターンロス変換と反射係数・同軸ケーブル損失の計算]({{ '/learn/calculator/#reflect' | relative_url }}) です。高い周波数で別のモードが立つと、反射の読みも乱れます。その上限の入口は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。大きさと位相を円の上で見る入口は [第12話]({{ '/manga/12-smith-chart/' | relative_url }}) です。会話はフィクション演出です。
 
 ## 出典
 
