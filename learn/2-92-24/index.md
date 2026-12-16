@@ -2,7 +2,7 @@
 layout: default
 title: "2.92mm（Kコネクタ）と2.4mmの互換性と見分け方"
 description: "2.92mm（Kコネクタ）と2.4mmの互換性と見分け方です。ねじが違い直接は嵌合せず、2.92mmはSMA・3.5mm、2.4mmは1.85mm（V）と同じ組です。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-09
+lastmod: 2026-12-16
 permalink: /learn/2-92-24/
 ---
 
@@ -15,8 +15,6 @@ permalink: /learn/2-92-24/
 2.92 mm は、資料が K とも呼びます。同じ組に入るのは SMA と 3.5 mm です。2.4 mm の同じ組は 1.85 mm で、資料が V とも呼びます。帯域名の K は、コネクタの K ではありません。分けは [規格・周波数]({{ '/spectrum/' | relative_url }}) です。
 
 ここにある数字は、IEC の公開案内と公開プレビュー、メーカーと計測器メーカーの公開資料から取った学習用の目安です。個別の製品が保証する値ではありません。同じ系列でも、資料が複数の周波数を置きます。平均して一つの上限にはしません。
-
-SMA、3.5 mm、2.92 mm のあいだの誘電体、ピン径、ピン位置は [SMA・3.5 mm・2.92 mm の互換]({{ '/learn/sma-35-292-compat/' | relative_url }}) です。2.4 mm と 1.85 mm のあいだの溝、ピン径、ピン位置は [2.4 mm と 1.85 mm]({{ '/learn/2-4-185/' | relative_url }}) です。このページは、各組の内部の寸法を持ちません。置くのは、2.92 mm と 2.4 mm のあいだのねじ、嵌合しないこと、アダプタ、見分け、取り扱いです。カットオフと、資料ごとの上限の置き方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。締付、清掃、ゲージの一般の手順は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、嵌合の原則は [深掘り]({{ '/learn/master/' | relative_url }}) です。K の経緯は [第11話]({{ '/manga/11-oldfield-k/' | relative_url }})、2.4 mm の経緯は [第15話]({{ '/manga/15-botka-24mm/' | relative_url }}) です。会話はフィクション演出で、発明者とは断定しません。このページでも、開発の主語と年は決めません。短い定義は [用語集の K コネクタ]({{ '/glossary/' | relative_url }}#k-connector) と [用語集の 2.4 mm]({{ '/glossary/' | relative_url }}#connector-2-4) です。
 
 ## 先に、確認できた違い
 

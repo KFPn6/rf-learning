@@ -2,7 +2,7 @@
 layout: default
 title: "SMAとTNCの違いと使い分け"
 description: "SMAの1/4-36とTNCの7/16-28、外導体内径4.13mmと6.5mm、直接は嵌合しないこと、変換アダプタ、出典ごとの周波数とトルクを整理します。TNCの50Ωと75Ωの見分けは別ページです。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-05
+lastmod: 2026-12-16
 permalink: /learn/sma-tnc/
 ---
 
@@ -15,8 +15,6 @@ SMA と TNC は、どちらもねじ結合の同軸コネクタです。掛か�
 Rosenberger の市販 TNC の案内は、BNC の特性と界面寸法に基づく、と書きます。続けて、ねじのロックにより、BNC に比べて高い環境負荷で使える、とも書きます。基づく、と、高い環境負荷、は、別の文です。SMA の題の 4.13 mm へ、その文は届いていません。同じ案内の注は、TNC の展開を二つ書きます。このページは、どちらの展開も採りません。
 
 ここにある数字は、公開の規格のプレビューと、メーカーの技術資料、計測器メーカーのアプリケーションノートから取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、資料が複数の周波数と、複数のトルクを置きます。平均して一つの上限にはしません。
-
-系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。ねじの SMA と、バヨネットの BNC は [SMAとBNC]({{ '/learn/sma-bnc/' | relative_url }}) です。同じ 6.5 mm の呼びで、バヨネットとねじを分ける組は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。N 型の 5/8-24 との違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。5/8-24 と 7/16-28 のあいだは [N型とTNC]({{ '/learn/n-tnc/' | relative_url }}) です。このページは、どちらもねじである SMA と TNC のあいだです。BNC の 50 Ω と 75 Ω の見分けは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。TNC の 50 Ω と 75 Ω の見分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、SMA と TNC のあいだの違いにとどめ、その表は写しません。BNC のピン径の見分けは写しません。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。SMA も TNC も、コネクタの呼びです。帯域名ではありません。
 
 ## 先に、確認できた違い
 
@@ -197,6 +195,7 @@ Rosenberger の reverse の案内は、SMA、BNC、TNC の reverse を、規格�
 - 3.5 mm、2.92 mm は [互換のページ]({{ '/learn/sma-35-292-compat/' | relative_url }})、中心の入れ替えの考えは [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }})、クイックロックは [QMAとSMA]({{ '/learn/qma-sma/' | relative_url }})、別のねじの 75 Ω は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。
 - 締付の幅は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) と [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - 名前の話は [第10話]({{ '/manga/10-bnc-name/' | relative_url }}) と [第13話]({{ '/manga/13-sma-origin/' | relative_url }}) です。会話はフィクション演出です。短い定義は [用語集の TNC]({{ '/glossary/' | relative_url }}#tnc) です。
+- 帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。SMA も TNC も、コネクタの呼びです。
 
 ## 出典
 

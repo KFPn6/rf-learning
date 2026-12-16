@@ -2,7 +2,7 @@
 layout: default
 title: "SMAとBNCの違いと使い分け"
 description: "SMAのねじ結合（資料の呼びは1/4-36 UNS）とBNCのバヨネットの違い、直接は嵌合しないこと、変換アダプタ、出典ごとの周波数、50Ωと75Ω、着脱とトルクの読み分けを整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-06
+lastmod: 2026-12-16
 permalink: /learn/sma-bnc/
 ---
 
@@ -13,8 +13,6 @@ permalink: /learn/sma-bnc/
 SMA と BNC は、どちらも高周波の同軸コネクタです。結合が違います。IEC 61169-15:2021 の題は、ねじ結合、特性インピーダンス 50 Ω、type SMA です。IEC 61169-8:2007 の題は、バヨネット、特性インピーダンス 50 Ω、type BNC です。Rosenberger の SMA の技術資料は、結合ねじを 1/4-36 UNS と書きます。BNC の資料は、二本のスタッドと、約四分の一回転です。ねじの山と、スタッドは、掛かり合う相手ではありません。系列をまたぐときは、変換アダプタです。
 
 ここにある数字は、公開の規格のプレビューと、メーカーの技術資料、計測器メーカーのアプリケーションノートから取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、資料が複数の周波数と、複数のトルクを置きます。平均して一つの上限にはしません。
-
-系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。N 型の 5/8-24 とのねじの違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。ねじの N 型と、このバヨネットの使い分けは [N型とBNC]({{ '/learn/n-bnc/' | relative_url }}) です。同じ 6.5 mm の呼びでねじにした TNC は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。どちらもねじである SMA と TNC の呼び、大きさ、周波数は [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }}) です。BNC の 50 Ω と 75 Ω の見分けと、誤嵌合の注意は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。このページは、BNC に両方があることと、その導線にとどめます。SMA が 3.5 mm、2.92 mm と機械的に嵌合しうることは [互換のページ]({{ '/learn/sma-35-292-compat/' | relative_url }})、中心を入れ替えた呼びは [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }})、クイックロックの QMA は [QMAとSMA]({{ '/learn/qma-sma/' | relative_url }}) です。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。
 
 ## 先に、確認できた違い
 

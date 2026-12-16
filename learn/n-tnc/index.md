@@ -2,7 +2,7 @@
 layout: default
 title: "N型とTNCの違いと使い分け"
 description: "N型の5/8-24とTNCの7/16-28、外導体内径7mmと6.5mm、どちらもねじで直接は嵌合しないこと、変換アダプタ、出典ごとの周波数と電力とトルク、屋外のシールを整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-05
+lastmod: 2026-12-16
 permalink: /learn/n-tnc/
 ---
 
@@ -15,8 +15,6 @@ N 型と TNC は、どちらもねじ結合の同軸コネクタです。掛か�
 Rosenberger の市販 TNC の案内は、BNC の特性と界面寸法に基づく、と書きます。続けて、ねじのロックにより、BNC に比べて高い環境負荷で使える、とも書きます。基づく、と、高い環境負荷、は、別の文です。N 型の題の 7 mm へ、その文は届いていません。同じ案内の注は、展開を Threaded Neill Concelman と Thread Navy Connector の二つ書きます。このページは、どちらの展開も採りません。経緯と発明者は、断定しません。
 
 ここにある数字は、公開の規格のプレビューと、メーカーの技術資料、計測器メーカーのアプリケーションノートから取った学習用の目安です。個別の製品が保証する値ではありません。同じ名前でも、資料が複数の周波数と、複数の電力と、複数のトルクを置きます。平均して一つの上限にはしません。
-
-系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。同じねじ同士の SMA との呼びの違いは [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。ねじの N 型と、バヨネットの BNC は [N型とBNC]({{ '/learn/n-bnc/' | relative_url }}) です。同じ 6.5 mm の呼びで、バヨネットとねじを分ける組は [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。どちらもねじである SMA と TNC は [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }}) です。このページは、どちらもねじである N 型と TNC のあいだです。N 型の 50 Ω と 75 Ω の見分けと、誤嵌合の注意は [N型の50Ωと75Ω]({{ '/learn/n-50-75/' | relative_url }}) です。このページは、N 型に両方があることと、その導線にとどめます。TNC の 50 Ω と 75 Ω の見分けは [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。このページは、N 型と TNC のあいだの違いにとどめ、その表は写しません。上限を平均しない読み方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。N 型も TNC も、コネクタの呼びです。帯域名ではありません。
 
 ## 先に、確認できた違い
 
@@ -228,6 +226,7 @@ Rosenberger の reverse の案内は、SMA、BNC、TNC の reverse を、規格�
 - 中心の入れ替えの考えは [SMA と RP-SMA]({{ '/learn/sma-rp-sma/' | relative_url }})、SMA が 3.5 mm や 2.92 mm と機械的に嵌合しうることは [互換のページ]({{ '/learn/sma-35-292-compat/' | relative_url }}) です。
 - 締付の幅は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) と [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
 - 名前の話は [第8話]({{ '/manga/08-paul-neill/' | relative_url }}) と [第10話]({{ '/manga/10-bnc-name/' | relative_url }}) です。会話はフィクション演出です。短い定義は [用語集の N 型]({{ '/glossary/' | relative_url }}#n-type) と [用語集の TNC]({{ '/glossary/' | relative_url }}#tnc) です。
+- 帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。N 型も TNC も、コネクタの呼びです。
 
 ## 出典
 

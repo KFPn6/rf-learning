@@ -2,7 +2,7 @@
 layout: default
 title: "LMR-200・LMR-240・LMR-400の違いと選び方"
 description: "LMR-200、LMR-240、LMR-400の違いを、外径、減衰量、曲げ半径、発泡ポリエチレンとアルミテープと編組で整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-11-11
+lastmod: 2026-12-16
 permalink: /learn/lmr-200-240-400/
 ---
 
@@ -13,8 +13,6 @@ permalink: /learn/lmr-200-240-400/
 LMR-200、LMR-240、LMR-400 は、Times Microwave Systems の低損失フレキシブル同軸として名前が出ます。三枚のデータシートは、題を Flexible Low Loss Communications Coax と書き、LMR の名の横に登録商標を示す ® を置いています。外被の太さ、同じ周波数の減衰、曲げ半径は、三つで揃いません。このページは、その読み分けと、選ぶときに見る順番です。
 
 数字は、その三枚の公開データシートから取った学習用の概数です。個別の製品が保証する値ではありません。外被の材料が分かれる行は、構造表とは別です。資料が違う行を、平均して一つの仕様にはしません。
-
-呼びを広く並べた一覧は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。そちらにある LMR-400 は、一覧の中の一行です。このページは、200、240、400 の見分けです。dB を長さへ掛ける手順は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、LMR-400 の係数を入れて概算する電卓は [電卓]({{ '/learn/calculator/#cable' | relative_url }}) です。細い RG 三本の読み分けは [RG-174・RG-316・RG-58]({{ '/learn/rg-174-316-58/' | relative_url }}) です。径と比誘電率の式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。ケーブルの呼びだけで端の系列は決まりません。N 型と SMA の例は [N型とSMA]({{ '/learn/n-sma/' | relative_url }}) です。
 
 ## 先に、確認できた違い
 

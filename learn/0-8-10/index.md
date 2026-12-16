@@ -2,7 +2,7 @@
 layout: default
 title: "0.8mmと1.0mm（W）の互換性と見分け方"
 description: "0.8mm（type 0,8）と1.0mm（W、W1）の互換性と見分け方です。ねじが違い直接は嵌合せず、あいだはアダプタです。1.35mmや1.85mmの組にも入りません。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-09
+lastmod: 2026-12-16
 permalink: /learn/0-8-10/
 ---
 
@@ -15,8 +15,6 @@ permalink: /learn/0-8-10/
 1.0 mm は、資料が W や W1 とも呼びます。1.85 mm（V）の組には入りません。1.35 mm（E）の組にも入りません。0.8 mm も、そのどちらの組にも入りません。帯域名の D と、コネクタの 0.8 mm は、別の言葉です。記事は、W バンドを 75 から 110 GHz とし、110 GHz を超える側を D-Band と呼びます。別の案内も、D-band という語を周波数の区間に置きます。このサイトの帯域表は、V と W を置いていて、D の区間は置いていません。分けは [規格・周波数]({{ '/spectrum/' | relative_url }}) です。帯域名の W（おおよそ 75–110 GHz）は、コネクタの W でもありません。
 
 ここにある数字は、IEC の公開案内、メーカーと計測器メーカーの公開資料から取った学習用の目安です。個別の製品が保証する値ではありません。同じ系列でも、資料が複数の周波数と、複数のトルクと、複数の開口を置きます。平均して一つの上限にはしません。
-
-1.85 mm と 1.0 mm のあいだのねじ、嵌合しないこと、アダプタは [1.85 mm と 1.0 mm]({{ '/learn/1-85-10/' | relative_url }}) です。このページは、その二つのあいだを、もう一度は書きません。1.35 mm がさらに別の組であることは、短い指摘にとどめます。詳細は [1.35 mm と 1.85 mm・1.0 mm]({{ '/learn/1-35/' | relative_url }}) です。2.4 mm と 1.85 mm の溝、ピン径、ピン位置は [2.4 mm と 1.85 mm]({{ '/learn/2-4-185/' | relative_url }}) です。2.92 mm と 2.4 mm のあいだは [2.92 mm と 2.4 mm]({{ '/learn/2-92-24/' | relative_url }}) です。SMA、3.5 mm、2.92 mm の組は [SMA・3.5 mm・2.92 mm の互換]({{ '/learn/sma-35-292-compat/' | relative_url }}) です。置くのは、0.8 mm と 1.0 mm のあいだのねじ、嵌合しないこと、アダプタ、見分け、取り扱いです。カットオフと、資料ごとの上限の置き方は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。締付、清掃、ゲージの一般の手順は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。系列の早見は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、嵌合の原則は [深掘り]({{ '/learn/master/' | relative_url }}) です。名前の話は [第11話]({{ '/manga/11-oldfield-k/' | relative_url }})、2.4 mm の経緯は [第15話]({{ '/manga/15-botka-24mm/' | relative_url }}) です。会話はフィクション演出で、発明者とは断定しません。このページでも、0.8 mm や W の経緯と、発明者と、商標の正式名は決めません。短い定義は [用語集の 0.8 mm]({{ '/glossary/' | relative_url }}#connector-0-8) と [用語集の 1.0 mm]({{ '/glossary/' | relative_url }}#connector-1-0) と [用語集の 1.35 mm]({{ '/glossary/' | relative_url }}#connector-1-35) です。
 
 ## 先に、確認できた違い
 
@@ -201,6 +199,7 @@ Anritsu のケア資料は、正の側で許容を外れるとピンが長すぎ
 - 清掃、一般のゲージ、セーバーは [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }})、嵌合の原則は [深掘り]({{ '/learn/master/' | relative_url }}) です。
 - 名前の話は [第11話]({{ '/manga/11-oldfield-k/' | relative_url }})、2.4 mm の経緯は [第15話]({{ '/manga/15-botka-24mm/' | relative_url }}) です。会話はフィクション演出で、発明者とは断定しません。
 - 帯域名の W と、記事が D-Band と呼ぶ側は [規格・周波数]({{ '/spectrum/' | relative_url }})、短い定義は [用語集の 0.8 mm]({{ '/glossary/' | relative_url }}#connector-0-8) と [用語集の 1.0 mm]({{ '/glossary/' | relative_url }}#connector-1-0) と [用語集の 1.35 mm]({{ '/glossary/' | relative_url }}#connector-1-35) です。
+- SMA、3.5 mm、2.92 mm の組は [SMA・3.5 mm・2.92 mm の互換]({{ '/learn/sma-35-292-compat/' | relative_url }}) です。
 
 ## 出典
 
