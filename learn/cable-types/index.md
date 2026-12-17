@@ -2,7 +2,7 @@
 layout: default
 title: "同軸ケーブルの種類一覧（RG-58・RG-316・セミリジッド・LMR-400）"
 description: "RG-58、RG-316、RG-142、RG-402/405（セミリジッド）、LMR-400、ハンドフォーマブル、低損失・位相安定の同軸を、インピーダンス、誘電体、損失の傾向、用途で整理します。"
-lastmod: 2026-11-11
+lastmod: 2026-12-17
 permalink: /learn/cable-types/
 ---
 
@@ -13,8 +13,6 @@ permalink: /learn/cable-types/
 高周波のアッセンブリで名前の出やすい同軸ケーブルを、インピーダンス、誘電体、損失の傾向、よくある用途で並べます。数字は、メーカーの整理表とデータシートから取った学習用の概数です。長さ、周波数、温度、版で変わります。個別の製品が保証する値ではありません。実際の値は、各メーカーのデータシートが定めます。
 
 RG-174、RG-316、RG-58 の三本だけを、外径、減衰、温度で読み分けるページは [RG-174・RG-316・RG-58]({{ '/learn/rg-174-316-58/' | relative_url }}) です。LMR-200、LMR-240、LMR-400 の三本だけを、外径、減衰、曲げ半径で読み分けるページは [LMR-200・LMR-240・LMR-400]({{ '/learn/lmr-200-240-400/' | relative_url }}) です。RG の番号は、同じ呼びでも中心導体や外被が分かれることがあります。このページの RG-58、RG-316、RG-142、RG-402、RG-405 は、Times Microwave Systems が MIL-C-17（現在の仕様書の呼びは MIL-DTL-17）を整理した表の、M17/28、M17/113、M17/60、M17/130、M17/133 の行です。LMR-400 は、同社の低損失フレキシブルの製品系列であり、軍用の RG 番号ではありません。ハンドフォーマブルと位相安定は、一つの呼びに固定せず、データシートのある一例で中身を見ます。
-
-コネクタの系列は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、断面の見方は [入門]({{ '/learn/beginner/' | relative_url }}) です。特性インピーダンスが径と比誘電率でどう決まるか、50 Ω と 75 Ω の読み分けは [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。BNC に付く RG-58 と RG-59 の分けは [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。テレビ用の S-5C-FB、S-4C-FB と F 型接栓の関係は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。ケーブルをコネクタ、ブーツ、ラベルと組んだときの構成、長さ、曲げは [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }}) です。減衰の単位と、長さ・周波数の計算は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。周波数と長さを入れる概算は [電卓]({{ '/learn/calculator/#cable' | relative_url }}) です。外部導体の構造と遮蔽の dB の読み方は [同軸ケーブルのシールド]({{ '/learn/shielding/' | relative_url }}) です。反射との切り分けは [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。
 
 ## 一覧
 
@@ -98,6 +96,15 @@ Times Microwave Systems の、Flexible Low Loss Communications Coax です。LMR
 HUBER+SUHNER の SUCOFLEX 526V の資料は、従来の VNA 用ケーブルでは PTFE の phase knee が +19 °C 付近に出る、と書いています。位相が温度で段をつけるのは、充実 PTFE の性質として知られている、という説明です。位相安定をうたうケーブルの誘電体を、このページでは一つの材料名に固定しません。
 
 低損失の給電線と、位相が落ちにくい試験ケーブルは、外径も誘電体も、図面の要求も違います。呼びを混ぜて代用しません。損失の dB を長さと周波数で読む手順は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。編組、箔、金属管の遮蔽の読み方は [同軸ケーブルのシールド]({{ '/learn/shielding/' | relative_url }}) です。ケーブルの使用周波数と、端のコネクタの定格のどちらが低いかは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。温度の段、曲げの度、ppm の読み方は [同軸ケーブルの位相安定性]({{ '/learn/phase-stability/' | relative_url }}) です。
+
+## 関連するページ
+
+- 系列は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、断面の見方は [入門]({{ '/learn/beginner/' | relative_url }}) です。
+- 径と比誘電率、50 Ω と 75 Ω の読み分けは [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
+- BNC に付く RG-58 と RG-59 は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }})、S-5C-FB、S-4C-FB と F 型接栓は [F型コネクタ]({{ '/learn/f-type/' | relative_url }}) です。
+- 構成、長さ、曲げは [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }}) です。
+- 減衰の単位と計算は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、周波数と長さの概算は [電卓]({{ '/learn/calculator/#cable' | relative_url }}) です。
+- 外部導体と遮蔽の dB は [同軸ケーブルのシールド]({{ '/learn/shielding/' | relative_url }})、反射との切り分けは [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。
 
 ## 出典
 

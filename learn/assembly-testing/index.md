@@ -2,7 +2,7 @@
 layout: default
 title: "同軸ケーブルの測定方法（VSWR・挿入損失・導通・TDR）"
 description: "同軸ケーブルアッセンブリの出荷前検査として、外観と寸法、導通、絶縁抵抗と耐電圧、VSWRとリターンロス、挿入損失、位相、TDRによる不良箇所の見方を整理します。値は学習用の概略で、製品の保証値ではありません。"
-lastmod: 2026-10-31
+lastmod: 2026-12-17
 permalink: /learn/assembly-testing/
 ---
 
@@ -11,8 +11,6 @@ permalink: /learn/assembly-testing/
 # 同軸ケーブルの測定方法（VSWR・挿入損失・導通・TDR）
 
 一本の高周波コネクタ＋同軸ケーブルアッセンブリを出荷する前に、何を確かめるかの地図です。外観と寸法、導通、絶縁抵抗と耐電圧、反射、挿入損失、図面が求めるときの位相、反射が悪いときの場所の切り分け、を分けて読みます。作業手順の社内標準ではなく、個別の製品が保証する値でもありません。試験電圧、周波数の範囲、合格の数字は、その図面と個別仕様です。最終的には、図面とメーカー指定に従います。
-
-構成と、切断から検査までの流れは [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }}) です。反射の式は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }})、減衰の dB は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、径と比誘電率が反射の元になることは [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。位相が温度と曲げで動く読み方は [同軸ケーブルの位相安定性]({{ '/learn/phase-stability/' | relative_url }})、測る周波数の上限は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、遮蔽の構造と dB の読み方は [同軸ケーブルのシールド]({{ '/learn/shielding/' | relative_url }}) です。短い定義は [用語集]({{ '/glossary/' | relative_url }}#assembly) です。
 
 ## 一つの数字では終わらない
 
@@ -131,6 +129,13 @@ NASA の公開の説明は、耐電圧を、比較的高い電圧をごく短い
 ## この先
 
 系列と周波数は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、締付と清掃とピン深さは [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }})、図面から試験までの視線は [現場の見方]({{ '/learn/field/' | relative_url }}) です。反射の換算表は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }})、dB/m の計算は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、位相の ppm と度は [同軸ケーブルの位相安定性]({{ '/learn/phase-stability/' | relative_url }}) です。
+
+## 関連するページ
+
+- 構成と、切断から検査までの流れは [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }}) です。
+- 反射の式は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }})、減衰の dB は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、径と比誘電率は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
+- 温度と曲げで動く位相は [同軸ケーブルの位相安定性]({{ '/learn/phase-stability/' | relative_url }})、測る周波数の上限は [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }})、遮蔽の構造と dB は [同軸ケーブルのシールド]({{ '/learn/shielding/' | relative_url }}) です。
+- 短い定義は [用語集]({{ '/glossary/' | relative_url }}#assembly) です。
 
 ## 出典
 

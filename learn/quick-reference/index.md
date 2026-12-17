@@ -2,7 +2,7 @@
 layout: default
 title: "高周波コネクタのトルク・VSWR・リターンロス早見表"
 description: "高周波アッセンブリで使うトルクレンチ、ピン深さゲージ、VNA、ストリップ工具、かしめ工具と、嵌合トルク、二面幅、VSWRとリターンロスの対応です。"
-lastmod: 2026-11-25
+lastmod: 2026-12-17
 permalink: /learn/quick-reference/
 ---
 
@@ -12,7 +12,7 @@ permalink: /learn/quick-reference/
 
 高周波コネクタと同軸ケーブルのアッセンブリを見るときに、名前の出やすい工具と、公開資料で幅を確認できた数字の早見です。作業手順の社内標準ではありません。嵌合トルクも二面幅も、材質とグレードと相手ポートで変わります。ここに無い系列は、空欄のままにしてあります。実際の値は、各メーカーの仕様が定めます。
 
-系列ごとの周波数と、トルクの出典の読み分けは [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。スナップオンの MCX、MMCX と、基板へ押し込む U.FL、SMP には、このページの N·m を割り当てていません。力の行は [小型RFコネクタ]({{ '/learn/small-rf-connectors/' | relative_url }}) です。上限が寸法とモードでどう決まるかは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。ケーブル側の呼びと損失の概数は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }})、dB/m の読み方は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、特性インピーダンスの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
+スナップオンの MCX、MMCX と、基板へ押し込む U.FL、SMP には、このページの N·m を割り当てていません。
 
 ## 工具
 
@@ -131,6 +131,13 @@ VSWR が 1 のとき Γ は 0 で、リターンロスは無限大に相当し�
 リターンロスは、数字が大きいほど反射が小さいです。VSWR 1.50 は 13.98 dB なので、用語集の「およそ 14 dB」と揃います。成績表の欄が、リターンロスを正の dB で書いているか、S11 を負の dB で書いているかは、その欄名で確認します。式の意味、反射電力の割合、挿入損失との切り分けは [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。表に無い値の換算と、ケーブル減衰の概算は [電卓]({{ '/learn/calculator/' | relative_url }}) です。重なる行の絶対値とリターンロスは、同じ丸めです。
 
 この表は、一つの周波数での反射の読み替えです。ケーブルの長さによる挿入損失とは別の数字です。長さと周波数での計算は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。円の上で反射の大きさと位相を見る入口は [第12話]({{ '/manga/12-smith-chart/' | relative_url }}) です。会話はフィクション演出です。この表の Γ は絶対値です。
+
+## 関連するページ
+
+- 系列ごとの周波数と、トルクの出典の読み分けは [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。
+- 力の行は [小型RFコネクタ]({{ '/learn/small-rf-connectors/' | relative_url }}) です。
+- 上限が寸法とモードでどう決まるかは [使用周波数の上限]({{ '/learn/frequency-limit/' | relative_url }}) です。
+- ケーブル側の呼びと損失の概数は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }})、dB/m の読み方は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、特性インピーダンスの式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
 
 ## 出典
 

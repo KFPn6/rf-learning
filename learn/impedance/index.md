@@ -2,7 +2,7 @@
 layout: default
 title: "特性インピーダンスの計算式（50Ωと75Ω・同軸ケーブル）"
 description: "同軸ケーブルの特性インピーダンスが、内導体の外径、外導体の内径、誘電体の比誘電率で決まることと、50Ωと75Ωの使い分け、混在時の反射を整理します。"
-lastmod: 2026-12-07
+lastmod: 2026-12-17
 permalink: /learn/impedance/
 ---
 
@@ -11,8 +11,6 @@ permalink: /learn/impedance/
 # 特性インピーダンスの計算式（50Ωと75Ω・同軸ケーブル）
 
 同軸ケーブルの特性インピーダンスが、どの寸法とどの材料で決まるか、50 Ω と 75 Ω がなぜ並ぶか、混ぜると何が起きるかを、公開資料の範囲で一ページにまとめます。個別の製品が保証する値ではありません。公差と、使う周波数の行は、各メーカーのデータシートが定めます。
-
-短い定義は [用語集]({{ '/glossary/' | relative_url }}#impedance) です。断面の絵は [入門]({{ '/learn/beginner/' | relative_url }}) です。呼びごとの 50 Ω と損失の概数は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。系列が 50 Ω か 75 Ω かは [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。反射係数から VSWR、リターンロスへの読み替えは [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。
 
 ## 何を指すか
 
@@ -105,6 +103,12 @@ VSWR = (1 + 0.2) / (1 − 0.2) = 1.50
 形だけを合わせた変換では、この不整合が測定に残ります。Keysight は、50 Ω の測定器で 75 Ω を測るとき、機械的な変換アダプタでは不整合が校正と測定の確度に影響する、と書いています。反射を抑える一例が、抵抗で合わせる最小損失パッドです。同社の 11852B は、50 Ω と 75 Ω の変換で、挿入損失がおよそ 5.7 dB、周波数は DC から 3 GHz、と案内されています。反射が減る代わりに、先へ届く信号はパッドの分だけ減ります。表示の Z0 を 75 に変えても、ポートの物理的なおよそ 50 Ω は変わりません。
 
 プラグの形が近くても、50 Ω と 75 Ω は別の指定です。75 Ω の N 型を 50 Ω と嵌合すると壊しうること、BNC が機械的には嵌合しうること、は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) に出典つきで書いてあります。BNC の嵌合ピン径、誘電体の見え方、混ぜたときの反射は [BNC の 50 Ω と 75 Ω]({{ '/learn/bnc-50-75/' | relative_url }}) です。TNC で、標準化された界面では完全な 75 Ω にならない、と書く資料の範囲と、出典ごとの周波数は [TNC の 50 Ω と 75 Ω]({{ '/learn/tnc-50-75/' | relative_url }}) です。結合の違いは [BNCとTNC]({{ '/learn/bnc-tnc/' | relative_url }}) です。ねじの SMA との大きさ、周波数は [SMAとTNC]({{ '/learn/sma-tnc/' | relative_url }}) です。境目の反射を、出荷前の一本でどう読むかの概略は [検査と測定]({{ '/learn/assembly-testing/' | relative_url }}) です。
+
+## 関連するページ
+
+- 短い定義は [用語集]({{ '/glossary/' | relative_url }}#impedance)、断面の絵は [入門]({{ '/learn/beginner/' | relative_url }}) です。
+- 呼びごとの 50 Ω と損失の概数は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }})、系列が 50 Ω か 75 Ω かは [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。
+- 反射係数から VSWR、リターンロスへの読み替えは [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }}) です。
 
 ## 出典
 

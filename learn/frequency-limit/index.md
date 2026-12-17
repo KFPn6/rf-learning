@@ -2,7 +2,7 @@
 layout: default
 title: "同軸コネクタの使用周波数の上限（カットオフ・SMA・3.5mm・2.92mm）"
 description: "同軸のTEMとTE11のカットオフ周波数の概算、SMA・3.5mm・2.92mm・2.4mm・1.85mmなど主要コネクタの使用周波数の早見、ケーブルとアダプタと嵌合で定格の上限まで使えないことがある点を整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-12-07
+lastmod: 2026-12-17
 permalink: /learn/frequency-limit/
 ---
 
@@ -11,8 +11,6 @@ permalink: /learn/frequency-limit/
 # 同軸コネクタの使用周波数の上限（カットオフ・SMA・3.5mm・2.92mm）
 
 コネクタと同軸ケーブルの「何 GHz まで」が、何で頭打ちになるかを、一ページにまとめます。基本の TEM モード、次に現れる TE11 のカットオフの概算、主要系列の資料が書く上限、定格の数字をそのまま使えない場合です。公開資料の式と、データシートの行から組み立てた学習用の読み方であり、個別の製品が保証する値ではありません。条件と、使う周波数の行は、各メーカーのデータシートが定めます。
-
-短い定義は [用語集の遮断周波数]({{ '/glossary/' | relative_url }}#cutoff) です。系列の結合と用途は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }}) です。径と比誘電率の式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。反射の読み方は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }})、減衰の dB は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。工具の早見は [数値早見]({{ '/learn/quick-reference/' | relative_url }}) です。帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。
 
 ## 基本のモードと、次のモード
 
@@ -214,6 +212,13 @@ Rosenberger の RPC-1.85 ストレートプラグ 08S141-270L5 は、周波数�
 - 測る範囲が、その一本の上限の外だと、反射の読みに別のモードが混ざります。測定の置き場所は [検査と測定]({{ '/learn/assembly-testing/' | relative_url }}) です。
 
 成績表の周波数範囲は、その一本を、指定の端のコネクタとケーブルで見た値を参照してください。このページの概算は、カタログの「何 GHz まで」が寸法と誘電体から来る、という入口です。
+
+## 関連するページ
+
+- 短い定義は [用語集の遮断周波数]({{ '/glossary/' | relative_url }}#cutoff) です。
+- 系列の結合と用途は [コネクタの種類]({{ '/learn/connector-types/' | relative_url }})、径と比誘電率の式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
+- 反射の読み方は [VSWR とリターンロス]({{ '/learn/vswr-return-loss/' | relative_url }})、減衰の dB は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。
+- 工具の早見は [数値早見]({{ '/learn/quick-reference/' | relative_url }})、帯域名との対応は [規格・周波数]({{ '/spectrum/' | relative_url }}) です。
 
 ## 出典
 

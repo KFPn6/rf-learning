@@ -2,7 +2,7 @@
 layout: default
 title: "同軸ケーブルのシールド構造と遮蔽効果（編組・箔・伝達インピーダンス）"
 description: "同軸ケーブルの編組、横巻、金属箔、二重・三重シールド、セミリジッドとセミフレキの外導体、遮蔽効果のdB、伝達インピーダンス、漏洩と外来ノイズ、コネクタ部の注意を整理します。値は学習用で、製品の保証値ではありません。"
-lastmod: 2026-11-11
+lastmod: 2026-12-17
 permalink: /learn/shielding/
 ---
 
@@ -11,8 +11,6 @@ permalink: /learn/shielding/
 # 同軸ケーブルのシールド構造と遮蔽効果（編組・箔・伝達インピーダンス）
 
 外部導体が、信号の戻り経路と、外への漏れ・外からの入りを抑える遮蔽を、同時に担うことを一ページにまとめます。編組、横巻（横巻き）、金属箔、二重とそれ以上の層、セミリジッドの金属管、セミフレキの外導体、遮蔽を dB で読む向き、伝達インピーダンス、コネクタの端で遮蔽が切れやすい箇所です。公開資料の定義と、データシートの行から組み立てた学習用の読み方であり、個別の製品が保証する値ではありません。層の数と、使う周波数の行は、各メーカーのデータシートが定めます。
-
-短い定義は [用語集のシールド]({{ '/glossary/' | relative_url }}#shield) です。呼びごとの外部導体は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }})、減衰の dB との切り分けは [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、端末の収め方は [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }})、遮蔽を試験の名前として置く場所は [検査と測定]({{ '/learn/assembly-testing/' | relative_url }}) です。表皮効果の入口は [用語集]({{ '/glossary/' | relative_url }}#skin-effect) です。
 
 ## 戻り経路と、遮蔽は同じ導体
 
@@ -200,6 +198,13 @@ Amphenol RF の組立資料は、クランプ型を、編組を二つの部品�
 ## この先
 
 呼びと外径は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }})、減衰の dB は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }})、端末の工程は [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }})、試験の項目は [検査と測定]({{ '/learn/assembly-testing/' | relative_url }}) です。図面から端末を見る視線は [現場の見方]({{ '/learn/field/' | relative_url }})、締付は [コネクタの取り扱い]({{ '/learn/connector-care/' | relative_url }}) です。
+
+## 関連するページ
+
+- 短い定義は [用語集のシールド]({{ '/glossary/' | relative_url }}#shield) です。
+- 呼びごとの外部導体は [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }})、減衰の dB との切り分けは [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。
+- 端末の収め方は [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }})、遮蔽を試験の名前として置く場所は [検査と測定]({{ '/learn/assembly-testing/' | relative_url }}) です。
+- 表皮効果の入口は [用語集]({{ '/glossary/' | relative_url }}#skin-effect) です。
 
 ## 出典
 

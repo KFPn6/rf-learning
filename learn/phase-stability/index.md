@@ -2,7 +2,7 @@
 layout: default
 title: "同軸ケーブルの位相安定性と電気長（温度・曲げ・PTFE）"
 description: "同軸ケーブルの位相と電気長、温度によるPTFEの相転移、曲げと振動、位相安定ケーブルと位相合わせ、ppmと度の読み方を整理します。値は学習用の例です。"
-lastmod: 2026-10-31
+lastmod: 2026-12-17
 permalink: /learn/phase-stability/
 ---
 
@@ -11,8 +11,6 @@ permalink: /learn/phase-stability/
 # 同軸ケーブルの位相安定性と電気長（温度・曲げ・PTFE）
 
 同軸ケーブルの位相が、温度と曲げでどう動くかを、一ページにまとめます。電気長と位相の関係、室温付近の PTFE の相転移、曲げと振動の仕様、位相を揃えたい測定系とアレイアンテナ、ppm と度の読み分けです。公開資料の式と、データシートの行から組み立てた学習用の読み方であり、個別の製品が保証する値ではありません。条件と、使う周波数の行は、各メーカーのデータシートが定めます。
-
-短い定義は [用語集の位相整合]({{ '/glossary/' | relative_url }}#phase-match) です。速度係数と呼びごとの並びは [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }}) です。比誘電率と位相速度の式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。減衰の dB は別の予算で、読み方は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。長さの測り方、最小曲げ半径、組としての位相整合は [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }}) です。
 
 ## 位相と電気長
 
@@ -163,6 +161,13 @@ Gore の同じ冊子は、依頼により、70 GHz までの位相または遅�
 </div>
 
 成績表の位相は、その一本を、指定の周波数と温度と形で測った値を見てください。このページの掛け算は、データシートの行を度と ppm のあいだで読む入口です。
+
+## 関連するページ
+
+- 短い定義は [用語集の位相整合]({{ '/glossary/' | relative_url }}#phase-match) です。
+- 速度係数と呼びごとの並びは [ケーブルの種類]({{ '/learn/cable-types/' | relative_url }})、比誘電率と位相速度の式は [特性インピーダンス]({{ '/learn/impedance/' | relative_url }}) です。
+- 減衰の dB は別の予算で、読み方は [同軸ケーブルの損失]({{ '/learn/cable-loss/' | relative_url }}) です。
+- 長さの測り方、最小曲げ半径、組としての位相整合は [アッセンブリの構造と製作工程]({{ '/learn/assembly-basics/' | relative_url }}) です。
 
 ## 出典
 
